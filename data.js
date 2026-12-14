@@ -1,92 +1,92 @@
 // 基金分析工作台 - 数据层
 // 数据源: 腾讯行情 + 东方财富公开API
-// 自动生成于 2026-12-13 01:57:27
+// 自动生成于 2026-12-14 01:43:02
 // 交易日数据, 仅供参考
 window.fundData = {
-  "updateTime": "2026-12-13 01:57 · 收市",
+  "updateTime": "2026-12-14 01:43 · 收市",
   "marketStatus": "closed",
   "dataSource": "腾讯行情 + 东方财富",
-  "tradingDate": "2026-12-11",
+  "tradingDate": "2026-12-14",
   "indices": [
     {
       "name": "上证指数",
       "code": "000001",
-      "value": 3629.1,
-      "change": -23.61,
-      "changePct": "-0.65%",
-      "high": 3634.02,
-      "low": 3604.43,
-      "volume": 558403534.0,
-      "amount": 851878480000.0
+      "value": 3641.99,
+      "change": 12.89,
+      "changePct": "+0.36%",
+      "high": 3646.5,
+      "low": 3630.06,
+      "volume": 103335216.0,
+      "amount": 143385540000.0
     },
     {
       "name": "深证成指",
       "code": "399001",
-      "value": 10684.36,
-      "change": -110.74,
-      "changePct": "-1.03%",
-      "high": 10741.99,
-      "low": 10530.46,
-      "volume": 613735966.0,
-      "amount": 862334790000.0
+      "value": 10824.2,
+      "change": 139.84,
+      "changePct": "+1.31%",
+      "high": 10846.61,
+      "low": 10753.41,
+      "volume": 124178452.0,
+      "amount": 169584610000.0
     },
     {
       "name": "创业板指",
       "code": "399006",
-      "value": 2316.96,
-      "change": -22.35,
-      "changePct": "-0.96%",
-      "high": 2341.09,
-      "low": 2262.48,
-      "volume": 165702715.0,
-      "amount": 388032170000.0
+      "value": 2335.31,
+      "change": 18.35,
+      "changePct": "+0.79%",
+      "high": 2344.46,
+      "low": 2332.21,
+      "volume": 33507877.0,
+      "amount": 72866210000.0
     },
     {
       "name": "科创50",
       "code": "000688",
-      "value": 1347.97,
-      "change": -39.17,
-      "changePct": "-2.82%",
-      "high": 1353.99,
-      "low": 1327.82,
-      "volume": 16921513.0,
-      "amount": 134881270000.0
+      "value": 1344.57,
+      "change": -3.4,
+      "changePct": "-0.25%",
+      "high": 1355.63,
+      "low": 1342.19,
+      "volume": 2455327.0,
+      "amount": 19375500000.0
     },
     {
       "name": "沪深300",
       "code": "000300",
-      "value": 3989.75,
-      "change": -27.2,
-      "changePct": "-0.68%",
-      "high": 3995.91,
-      "low": 3952.37,
-      "volume": 227797541.0,
-      "amount": 469911560000.0
+      "value": 4007.93,
+      "change": 18.18,
+      "changePct": "+0.46%",
+      "high": 4013.18,
+      "low": 3993.1,
+      "volume": 32704730.0,
+      "amount": 73707850000.0
     },
     {
       "name": "中证500",
       "code": "000905",
-      "value": 6486.88,
-      "change": -74.57,
-      "changePct": "-1.14%",
-      "high": 6515.1,
-      "low": 6405.75,
-      "volume": 179606650.0,
-      "amount": 336650520000.0
+      "value": 6585.08,
+      "change": 98.2,
+      "changePct": "+1.51%",
+      "high": 6593.89,
+      "low": 6522.17,
+      "volume": 30742975.0,
+      "amount": 53679390000.0
     }
   ],
   "marketKPIs": {
     "totalAmount": {
-      "val": "3.04万亿",
+      "val": "5325.99亿",
       "label": "成交额",
-      "rawAmount": 3043688790000.0,
+      "rawAmount": 532599100000.0,
       "change": ""
     },
     "upDown": {
-      "val": "2,029/1,985",
+      "val": "3,557/1,221",
       "label": "涨/跌家数",
-      "rawUp": 2029,
-      "rawDown": 1985,
+      "rawUp": 3557,
+      "rawDown": 1221,
       "change": ""
     },
     "northFlow": {
@@ -100,15 +100,15 @@ window.fundData = {
     }
   },
   "capitalFlow": {
-    "totalInflow": 5.99,
+    "totalInflow": 1.9,
     "totalOutflow": 0,
-    "netFlow": 5.99,
+    "netFlow": 1.9,
     "netFlowTrend": [
-      1.2,
-      2.4,
-      3.59,
-      4.79,
-      5.99
+      0.38,
+      0.76,
+      1.14,
+      1.52,
+      1.9
     ],
     "northBound": {
       "net": 0.0,
@@ -127,421 +127,421 @@ window.fundData = {
   },
   "sectorFlow": [
     {
-      "name": "银行",
-      "inflow": 2.44,
-      "pct": 0.11
-    },
-    {
-      "name": "煤炭",
-      "inflow": 1.75,
-      "pct": 0.43
-    },
-    {
-      "name": "医疗",
-      "inflow": 1.0,
-      "pct": 0.3
-    },
-    {
-      "name": "新能源车",
-      "inflow": 0.32,
-      "pct": 0.08
-    },
-    {
-      "name": "家电",
-      "inflow": 0.24,
-      "pct": 1.76
-    },
-    {
-      "name": "游戏",
-      "inflow": 0.23,
-      "pct": 0.76
-    },
-    {
-      "name": "基建",
-      "inflow": 0.01,
-      "pct": 0.31
-    },
-    {
-      "name": "医药",
-      "inflow": 0.0,
-      "pct": 0.0
-    },
-    {
-      "name": "农业",
-      "inflow": 0.0,
-      "pct": 0.0
-    },
-    {
-      "name": "食品",
-      "inflow": 0.0,
-      "pct": 0.0
-    },
-    {
-      "name": "钢铁",
-      "inflow": -0.11,
-      "pct": -0.1
-    },
-    {
-      "name": "新能源",
-      "inflow": -0.18,
-      "pct": -0.65
-    },
-    {
-      "name": "地产",
-      "inflow": -0.34,
-      "pct": -0.46
-    },
-    {
-      "name": "光伏",
-      "inflow": -0.39,
-      "pct": -1.23
-    },
-    {
-      "name": "军工",
-      "inflow": -0.48,
-      "pct": -1.65
+      "name": "白酒",
+      "inflow": 0.5,
+      "pct": 1.24
     },
     {
       "name": "传媒",
-      "inflow": -0.51,
-      "pct": -0.13
+      "inflow": 0.22,
+      "pct": 2.9
     },
     {
-      "name": "创新药",
-      "inflow": -1.01,
-      "pct": -0.63
+      "name": "有色",
+      "inflow": 0.19,
+      "pct": 1.29
     },
     {
       "name": "券商",
-      "inflow": -1.63,
-      "pct": -0.86
+      "inflow": 0.18,
+      "pct": 0.65
     },
     {
-      "name": "白酒",
-      "inflow": -2.71,
-      "pct": -0.62
+      "name": "5G",
+      "inflow": 0.17,
+      "pct": 0.97
     },
     {
-      "name": "通信",
-      "inflow": -5.75,
-      "pct": -1.71
+      "name": "医疗",
+      "inflow": 0.16,
+      "pct": 0.29
+    },
+    {
+      "name": "创新药",
+      "inflow": 0.15,
+      "pct": 0.76
+    },
+    {
+      "name": "军工",
+      "inflow": 0.12,
+      "pct": 1.36
+    },
+    {
+      "name": "游戏",
+      "inflow": 0.11,
+      "pct": 4.54
+    },
+    {
+      "name": "光伏",
+      "inflow": 0.1,
+      "pct": 0.93
+    },
+    {
+      "name": "地产",
+      "inflow": 0.07,
+      "pct": 1.48
+    },
+    {
+      "name": "云计算",
+      "inflow": 0.07,
+      "pct": 1.36
+    },
+    {
+      "name": "人工智能",
+      "inflow": 0.06,
+      "pct": 0.78
+    },
+    {
+      "name": "新能源",
+      "inflow": 0.05,
+      "pct": 1.48
+    },
+    {
+      "name": "新能源车",
+      "inflow": 0.04,
+      "pct": 2.73
+    },
+    {
+      "name": "食品",
+      "inflow": 0.03,
+      "pct": 1.07
+    },
+    {
+      "name": "农业",
+      "inflow": 0.02,
+      "pct": 1.37
+    },
+    {
+      "name": "计算机",
+      "inflow": 0.01,
+      "pct": 1.41
+    },
+    {
+      "name": "钢铁",
+      "inflow": 0.01,
+      "pct": 1.29
+    },
+    {
+      "name": "基建",
+      "inflow": 0.0,
+      "pct": 0.94
     }
   ],
   "sectors": [
     {
-      "name": "家电",
-      "code": "159996",
-      "price": 1.446,
-      "changePct": 1.76,
-      "change": 0.025,
-      "turnover": 0.8
-    },
-    {
       "name": "游戏",
       "code": "516010",
-      "price": 0.926,
-      "changePct": 0.76,
-      "change": 0.007,
-      "turnover": 0.77
-    },
-    {
-      "name": "煤炭",
-      "code": "515220",
-      "price": 1.179,
-      "changePct": 0.43,
-      "change": 0.005,
-      "turnover": 5.85
-    },
-    {
-      "name": "基建",
-      "code": "516950",
-      "price": 0.956,
-      "changePct": 0.31,
-      "change": 0.003,
-      "turnover": 0.05
-    },
-    {
-      "name": "医疗",
-      "code": "512170",
-      "price": 0.339,
-      "changePct": 0.3,
-      "change": 0.001,
-      "turnover": 3.33
-    },
-    {
-      "name": "银行",
-      "code": "512800",
-      "price": 0.902,
-      "changePct": 0.11,
-      "change": 0.001,
-      "turnover": 8.15
-    },
-    {
-      "name": "新能源车",
-      "code": "515030",
-      "price": 1.211,
-      "changePct": 0.08,
-      "change": 0.001,
-      "turnover": 1.08
-    },
-    {
-      "name": "医药",
-      "code": "512010",
-      "price": 0.388,
-      "changePct": 0.0,
-      "change": 0.0,
-      "turnover": 2.06
-    },
-    {
-      "name": "农业",
-      "code": "159825",
-      "price": 0.73,
-      "changePct": 0.0,
-      "change": 0.0,
-      "turnover": 0.49
-    },
-    {
-      "name": "食品",
-      "code": "515710",
-      "price": 0.56,
-      "changePct": 0.0,
-      "change": 0.0,
-      "turnover": 0.35
-    },
-    {
-      "name": "钢铁",
-      "code": "515210",
-      "price": 1.009,
-      "changePct": -0.1,
-      "change": -0.001,
+      "price": 0.968,
+      "changePct": 4.54,
+      "change": 0.042,
       "turnover": 0.36
     },
     {
       "name": "传媒",
       "code": "512980",
-      "price": 0.759,
-      "changePct": -0.13,
-      "change": -0.001,
-      "turnover": 1.7
+      "price": 0.781,
+      "changePct": 2.9,
+      "change": 0.022,
+      "turnover": 0.73
     },
     {
-      "name": "地产",
-      "code": "512200",
-      "price": 1.084,
-      "changePct": -0.46,
-      "change": -0.005,
-      "turnover": 1.13
-    },
-    {
-      "name": "白酒",
-      "code": "512690",
-      "price": 0.482,
-      "changePct": -0.62,
-      "change": -0.003,
-      "turnover": 9.02
-    },
-    {
-      "name": "创新药",
-      "code": "159992",
-      "price": 0.793,
-      "changePct": -0.63,
-      "change": -0.005,
-      "turnover": 3.36
+      "name": "新能源车",
+      "code": "515030",
+      "price": 1.244,
+      "changePct": 2.73,
+      "change": 0.033,
+      "turnover": 0.14
     },
     {
       "name": "新能源",
       "code": "516160",
-      "price": 1.822,
-      "changePct": -0.65,
-      "change": -0.012,
-      "turnover": 0.59
+      "price": 1.849,
+      "changePct": 1.48,
+      "change": 0.027,
+      "turnover": 0.18
     },
     {
-      "name": "券商",
-      "code": "512000",
-      "price": 0.462,
-      "changePct": -0.86,
-      "change": -0.004,
-      "turnover": 5.44
-    },
-    {
-      "name": "光伏",
-      "code": "515790",
-      "price": 0.644,
-      "changePct": -1.23,
-      "change": -0.008,
-      "turnover": 1.3
-    },
-    {
-      "name": "军工",
-      "code": "512660",
-      "price": 0.954,
-      "changePct": -1.65,
-      "change": -0.016,
-      "turnover": 1.6
-    },
-    {
-      "name": "通信",
-      "code": "515880",
-      "price": 0.402,
-      "changePct": -1.71,
-      "change": -0.007,
-      "turnover": 19.16
-    },
-    {
-      "name": "有色",
-      "code": "512400",
-      "price": 1.316,
-      "changePct": -2.01,
-      "change": -0.027,
-      "turnover": 2.81
-    },
-    {
-      "name": "5G",
-      "code": "515050",
-      "price": 0.619,
-      "changePct": -2.21,
-      "change": -0.014,
-      "turnover": 5.55
-    },
-    {
-      "name": "人工智能",
-      "code": "515980",
-      "price": 0.773,
-      "changePct": -2.52,
-      "change": -0.02,
-      "turnover": 1.92
-    },
-    {
-      "name": "云计算",
-      "code": "516510",
-      "price": 1.402,
-      "changePct": -2.91,
-      "change": -0.042,
-      "turnover": 0.86
-    },
-    {
-      "name": "电子",
-      "code": "515260",
-      "price": 0.615,
-      "changePct": -3.0,
-      "change": -0.019,
-      "turnover": 0.37
+      "name": "地产",
+      "code": "512200",
+      "price": 1.1,
+      "changePct": 1.48,
+      "change": 0.016,
+      "turnover": 0.23
     },
     {
       "name": "计算机",
       "code": "512720",
-      "price": 0.99,
-      "changePct": -3.13,
-      "change": -0.032,
-      "turnover": 0.18
+      "price": 1.004,
+      "changePct": 1.41,
+      "change": 0.014,
+      "turnover": 0.02
+    },
+    {
+      "name": "农业",
+      "code": "159825",
+      "price": 0.74,
+      "changePct": 1.37,
+      "change": 0.01,
+      "turnover": 0.06
+    },
+    {
+      "name": "军工",
+      "code": "512660",
+      "price": 0.967,
+      "changePct": 1.36,
+      "change": 0.013,
+      "turnover": 0.41
+    },
+    {
+      "name": "云计算",
+      "code": "516510",
+      "price": 1.421,
+      "changePct": 1.36,
+      "change": 0.019,
+      "turnover": 0.23
+    },
+    {
+      "name": "钢铁",
+      "code": "515210",
+      "price": 1.022,
+      "changePct": 1.29,
+      "change": 0.013,
+      "turnover": 0.05
+    },
+    {
+      "name": "有色",
+      "code": "512400",
+      "price": 1.333,
+      "changePct": 1.29,
+      "change": 0.017,
+      "turnover": 0.63
+    },
+    {
+      "name": "白酒",
+      "code": "512690",
+      "price": 0.488,
+      "changePct": 1.24,
+      "change": 0.006,
+      "turnover": 1.68
+    },
+    {
+      "name": "食品",
+      "code": "515710",
+      "price": 0.566,
+      "changePct": 1.07,
+      "change": 0.006,
+      "turnover": 0.09
+    },
+    {
+      "name": "5G",
+      "code": "515050",
+      "price": 0.625,
+      "changePct": 0.97,
+      "change": 0.006,
+      "turnover": 0.57
+    },
+    {
+      "name": "基建",
+      "code": "516950",
+      "price": 0.965,
+      "changePct": 0.94,
+      "change": 0.009,
+      "turnover": 0.01
+    },
+    {
+      "name": "光伏",
+      "code": "515790",
+      "price": 0.65,
+      "changePct": 0.93,
+      "change": 0.006,
+      "turnover": 0.32
+    },
+    {
+      "name": "人工智能",
+      "code": "515980",
+      "price": 0.779,
+      "changePct": 0.78,
+      "change": 0.006,
+      "turnover": 0.19
+    },
+    {
+      "name": "创新药",
+      "code": "159992",
+      "price": 0.799,
+      "changePct": 0.76,
+      "change": 0.006,
+      "turnover": 0.49
+    },
+    {
+      "name": "券商",
+      "code": "512000",
+      "price": 0.465,
+      "changePct": 0.65,
+      "change": 0.003,
+      "turnover": 0.6
+    },
+    {
+      "name": "医疗",
+      "code": "512170",
+      "price": 0.34,
+      "changePct": 0.29,
+      "change": 0.001,
+      "turnover": 0.53
+    },
+    {
+      "name": "医药",
+      "code": "512010",
+      "price": 0.389,
+      "changePct": 0.26,
+      "change": 0.001,
+      "turnover": 0.47
+    },
+    {
+      "name": "通信",
+      "code": "515880",
+      "price": 0.403,
+      "changePct": 0.25,
+      "change": 0.001,
+      "turnover": 2.19
+    },
+    {
+      "name": "电子",
+      "code": "515260",
+      "price": 0.616,
+      "changePct": 0.16,
+      "change": 0.001,
+      "turnover": 0.04
+    },
+    {
+      "name": "家电",
+      "code": "159996",
+      "price": 1.448,
+      "changePct": 0.14,
+      "change": 0.002,
+      "turnover": 0.13
     },
     {
       "name": "半导体",
       "code": "512480",
-      "price": 0.807,
-      "changePct": -3.35,
-      "change": -0.028,
-      "turnover": 11.83
+      "price": 0.805,
+      "changePct": -0.25,
+      "change": -0.002,
+      "turnover": 1.71
+    },
+    {
+      "name": "煤炭",
+      "code": "515220",
+      "price": 1.176,
+      "changePct": -0.25,
+      "change": -0.003,
+      "turnover": 0.55
+    },
+    {
+      "name": "银行",
+      "code": "512800",
+      "price": 0.899,
+      "changePct": -0.33,
+      "change": -0.003,
+      "turnover": 1.61
     },
     {
       "name": "芯片",
       "code": "159995",
-      "price": 0.877,
-      "changePct": -3.73,
-      "change": -0.034,
-      "turnover": 6.56
+      "price": 0.874,
+      "changePct": -0.34,
+      "change": -0.003,
+      "turnover": 1.45
     }
   ],
   "etfFlow": [
     {
-      "name": "新能源ETF",
-      "code": "516160",
-      "price": 1.822,
-      "changePct": -0.65,
-      "amount": 0.59,
-      "netFlow": -0.15
-    },
-    {
-      "name": "医药ETF",
-      "code": "512010",
-      "price": 0.388,
-      "changePct": 0.0,
-      "amount": 2.06,
-      "netFlow": -0.52
-    },
-    {
-      "name": "券商ETF",
-      "code": "512000",
-      "price": 0.462,
-      "changePct": -0.86,
-      "amount": 5.44,
-      "netFlow": -1.36
-    },
-    {
       "name": "沪深300ETF",
-      "code": "159919",
-      "price": 4.244,
-      "changePct": -0.79,
-      "amount": 7.14,
-      "netFlow": -1.79
-    },
-    {
-      "name": "沪深300ETF",
-      "code": "510310",
-      "price": 3.951,
-      "changePct": -0.7,
-      "amount": 9.1,
-      "netFlow": -2.27
-    },
-    {
-      "name": "半导体ETF",
-      "code": "512480",
-      "price": 0.807,
-      "changePct": -3.35,
-      "amount": 11.83,
-      "netFlow": -2.96
-    },
-    {
-      "name": "上证50ETF",
-      "code": "510050",
-      "price": 2.87,
-      "changePct": -0.76,
-      "amount": 21.45,
-      "netFlow": -5.36
+      "code": "510300",
+      "price": 4.085,
+      "changePct": 0.44,
+      "amount": 6.09,
+      "netFlow": 1.52
     },
     {
       "name": "中证500ETF",
       "code": "510500",
-      "price": 6.533,
-      "changePct": -1.02,
-      "amount": 39.39,
-      "netFlow": -9.85
+      "price": 6.63,
+      "changePct": 1.48,
+      "amount": 3.44,
+      "netFlow": 0.86
     },
     {
       "name": "沪深300ETF",
-      "code": "510300",
-      "price": 4.067,
-      "changePct": -0.64,
-      "amount": 44.45,
-      "netFlow": -11.11
+      "code": "510310",
+      "price": 3.97,
+      "changePct": 0.48,
+      "amount": 1.14,
+      "netFlow": 0.28
+    },
+    {
+      "name": "券商ETF",
+      "code": "512000",
+      "price": 0.465,
+      "changePct": 0.65,
+      "amount": 0.6,
+      "netFlow": 0.15
+    },
+    {
+      "name": "沪深300ETF",
+      "code": "159919",
+      "price": 4.266,
+      "changePct": 0.52,
+      "amount": 0.57,
+      "netFlow": 0.14
+    },
+    {
+      "name": "医药ETF",
+      "code": "512010",
+      "price": 0.389,
+      "changePct": 0.26,
+      "amount": 0.47,
+      "netFlow": 0.12
+    },
+    {
+      "name": "新能源ETF",
+      "code": "516160",
+      "price": 1.849,
+      "changePct": 1.48,
+      "amount": 0.18,
+      "netFlow": 0.05
+    },
+    {
+      "name": "上证50ETF",
+      "code": "510050",
+      "price": 2.868,
+      "changePct": -0.07,
+      "amount": 1.66,
+      "netFlow": -0.42
+    },
+    {
+      "name": "半导体ETF",
+      "code": "512480",
+      "price": 0.805,
+      "changePct": -0.25,
+      "amount": 1.71,
+      "netFlow": -0.43
     },
     {
       "name": "科创50ETF",
       "code": "588000",
-      "price": 1.427,
-      "changePct": -2.93,
-      "amount": 102.63,
-      "netFlow": -25.66
+      "price": 1.425,
+      "changePct": -0.14,
+      "amount": 15.27,
+      "netFlow": -3.82
     }
   ],
   "nationalTeamETF": [
     {
       "name": "华泰柏瑞沪深300ETF",
       "code": "510300",
-      "price": 4.067,
-      "changePct": -0.64,
-      "amount": 44.45,
+      "price": 4.084,
+      "changePct": 0.42,
+      "amount": 6.1,
       "share": "--",
       "shareChange": "--",
       "status": "正常"
@@ -549,9 +549,9 @@ window.fundData = {
     {
       "name": "华夏上证50ETF",
       "code": "510050",
-      "price": 2.87,
-      "changePct": -0.76,
-      "amount": 21.45,
+      "price": 2.868,
+      "changePct": -0.07,
+      "amount": 1.67,
       "share": "--",
       "shareChange": "--",
       "status": "正常"
@@ -559,9 +559,9 @@ window.fundData = {
     {
       "name": "南方中证500ETF",
       "code": "510500",
-      "price": 6.533,
-      "changePct": -1.02,
-      "amount": 39.39,
+      "price": 6.63,
+      "changePct": 1.48,
+      "amount": 3.44,
       "share": "--",
       "shareChange": "--",
       "status": "正常"
@@ -569,9 +569,9 @@ window.fundData = {
     {
       "name": "嘉实沪深300ETF",
       "code": "159919",
-      "price": 4.244,
-      "changePct": -0.79,
-      "amount": 7.14,
+      "price": 4.264,
+      "changePct": 0.47,
+      "amount": 0.57,
       "share": "--",
       "shareChange": "--",
       "status": "正常"
@@ -579,9 +579,9 @@ window.fundData = {
     {
       "name": "易方达沪深300ETF",
       "code": "510310",
-      "price": 3.951,
-      "changePct": -0.7,
-      "amount": 9.1,
+      "price": 3.97,
+      "changePct": 0.48,
+      "amount": 1.14,
       "share": "--",
       "shareChange": "--",
       "status": "正常"
@@ -589,77 +589,7 @@ window.fundData = {
   ],
   "sectorCrowding": [
     {
-      "name": "家电",
-      "turnover": 0.8,
-      "percentile": 25,
-      "level": "低",
-      "status": "低拥挤"
-    },
-    {
       "name": "游戏",
-      "turnover": 0.77,
-      "percentile": 25,
-      "level": "低",
-      "status": "低拥挤"
-    },
-    {
-      "name": "煤炭",
-      "turnover": 5.85,
-      "percentile": 25,
-      "level": "低",
-      "status": "低拥挤"
-    },
-    {
-      "name": "基建",
-      "turnover": 0.05,
-      "percentile": 25,
-      "level": "低",
-      "status": "低拥挤"
-    },
-    {
-      "name": "医疗",
-      "turnover": 3.33,
-      "percentile": 25,
-      "level": "低",
-      "status": "低拥挤"
-    },
-    {
-      "name": "银行",
-      "turnover": 8.15,
-      "percentile": 25,
-      "level": "低",
-      "status": "低拥挤"
-    },
-    {
-      "name": "新能源车",
-      "turnover": 1.08,
-      "percentile": 25,
-      "level": "低",
-      "status": "低拥挤"
-    },
-    {
-      "name": "医药",
-      "turnover": 2.06,
-      "percentile": 25,
-      "level": "低",
-      "status": "低拥挤"
-    },
-    {
-      "name": "农业",
-      "turnover": 0.49,
-      "percentile": 25,
-      "level": "低",
-      "status": "低拥挤"
-    },
-    {
-      "name": "食品",
-      "turnover": 0.35,
-      "percentile": 25,
-      "level": "低",
-      "status": "低拥挤"
-    },
-    {
-      "name": "钢铁",
       "turnover": 0.36,
       "percentile": 25,
       "level": "低",
@@ -667,66 +597,136 @@ window.fundData = {
     },
     {
       "name": "传媒",
-      "turnover": 1.7,
+      "turnover": 0.73,
       "percentile": 25,
       "level": "低",
       "status": "低拥挤"
     },
     {
-      "name": "地产",
-      "turnover": 1.13,
-      "percentile": 25,
-      "level": "低",
-      "status": "低拥挤"
-    },
-    {
-      "name": "白酒",
-      "turnover": 9.02,
-      "percentile": 25,
-      "level": "低",
-      "status": "低拥挤"
-    },
-    {
-      "name": "创新药",
-      "turnover": 3.36,
+      "name": "新能源车",
+      "turnover": 0.14,
       "percentile": 25,
       "level": "低",
       "status": "低拥挤"
     },
     {
       "name": "新能源",
-      "turnover": 0.59,
+      "turnover": 0.18,
       "percentile": 25,
       "level": "低",
       "status": "低拥挤"
     },
     {
-      "name": "券商",
-      "turnover": 5.44,
+      "name": "地产",
+      "turnover": 0.23,
       "percentile": 25,
       "level": "低",
       "status": "低拥挤"
     },
     {
-      "name": "光伏",
-      "turnover": 1.3,
+      "name": "计算机",
+      "turnover": 0.02,
+      "percentile": 25,
+      "level": "低",
+      "status": "低拥挤"
+    },
+    {
+      "name": "农业",
+      "turnover": 0.06,
       "percentile": 25,
       "level": "低",
       "status": "低拥挤"
     },
     {
       "name": "军工",
-      "turnover": 1.6,
+      "turnover": 0.41,
       "percentile": 25,
       "level": "低",
       "status": "低拥挤"
     },
     {
-      "name": "通信",
-      "turnover": 19.16,
-      "percentile": 55,
-      "level": "中",
-      "status": "适中"
+      "name": "云计算",
+      "turnover": 0.23,
+      "percentile": 25,
+      "level": "低",
+      "status": "低拥挤"
+    },
+    {
+      "name": "钢铁",
+      "turnover": 0.05,
+      "percentile": 25,
+      "level": "低",
+      "status": "低拥挤"
+    },
+    {
+      "name": "有色",
+      "turnover": 0.63,
+      "percentile": 25,
+      "level": "低",
+      "status": "低拥挤"
+    },
+    {
+      "name": "白酒",
+      "turnover": 1.68,
+      "percentile": 25,
+      "level": "低",
+      "status": "低拥挤"
+    },
+    {
+      "name": "食品",
+      "turnover": 0.09,
+      "percentile": 25,
+      "level": "低",
+      "status": "低拥挤"
+    },
+    {
+      "name": "5G",
+      "turnover": 0.57,
+      "percentile": 25,
+      "level": "低",
+      "status": "低拥挤"
+    },
+    {
+      "name": "基建",
+      "turnover": 0.01,
+      "percentile": 25,
+      "level": "低",
+      "status": "低拥挤"
+    },
+    {
+      "name": "光伏",
+      "turnover": 0.32,
+      "percentile": 25,
+      "level": "低",
+      "status": "低拥挤"
+    },
+    {
+      "name": "人工智能",
+      "turnover": 0.19,
+      "percentile": 25,
+      "level": "低",
+      "status": "低拥挤"
+    },
+    {
+      "name": "创新药",
+      "turnover": 0.49,
+      "percentile": 25,
+      "level": "低",
+      "status": "低拥挤"
+    },
+    {
+      "name": "券商",
+      "turnover": 0.6,
+      "percentile": 25,
+      "level": "低",
+      "status": "低拥挤"
+    },
+    {
+      "name": "医疗",
+      "turnover": 0.53,
+      "percentile": 25,
+      "level": "低",
+      "status": "低拥挤"
     }
   ],
   "funds": [
@@ -5620,80 +5620,80 @@ window.fundData = {
   ],
   "news": [
     {
-      "title": "财政部党组书记、部长蓝佛安12月11日主持召开党组会议，传达学习中央经济工作会议精神，研究财政部门贯彻落实工作。",
+      "title": "作为定调来年经济工作方向的最高级别会议，中央经济工作会议已落下帷幕。财联社梳理发现，本次会议在资本市场、就业、房地产、消费、科技、风险治理等多个领域的表述出现了近年来少有的结构性调整，八位券商首席经济学家、分析师给出了解读。一是资本市场稳定纳入统筹发展和安全的范畴，券商首席认为，会议把稳市机制放进防风险框架，意味着稳资本市场已提升到关乎经济社会发展底线问题的层级。",
       "tag": "快讯",
       "source": "东方财富",
-      "time": "00:10",
+      "time": "08:47",
       "impact": "neutral"
     },
     {
-      "title": "12月11日，华为心声社区发布《同心聚力，智创未来》——华为副董事长、轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞。徐直军透露，2026年华为经营稳健，规模有望突破历史最高值，超过万亿元人民币，整体好于预期。",
+      "title": "12月以来，多地证监局密集开展行动，助力稳市场稳预期。山东证监局、深圳证监局、江苏证监局等联合其他监管部门引导辖区上市公司加大股票回购增持力度，用好股票回购增持再贷款政策工具。四川证监局在引导辖区加大上市机构股份回购力度的同时，大力推动辖区中长期资金入市。近日，山东证监局召开辖区上市公司股票回购增持座谈会。",
       "tag": "快讯",
       "source": "东方财富",
-      "time": "00:33",
+      "time": "07:22",
       "impact": "neutral"
     },
     {
-      "title": "2026年中央经济工作会议通稿中，“就业”一词出现了12次，去年是4次。但比次数更值得关注的，是“就业”出现的位置。在总体要求中，会议明确“把实施扩大内需战略和就业优先战略摆在突出位置”。扩大内需和就业优先，第一次被并列摆在明年经济工作的“前置项”。再看宏观政策。会议提出“要强化就业优先政策”。据新华社报道，这是中央经济工作会议首次在财政政策、货币政策后单独强调就业优先政策。",
+      "title": "12月14日，新华社及旗下权威财经媒体聚焦多部门部署明年重点工作、房企发债新规等热点话题。具体来看：国家发展改革委、财政部等多部门明确明年工作重点，将激发内需潜力摆在突出位置；房企发债新规实施，融资评估重心由“主体信用”转向项目质量与现金流；A股震荡整固行情之下，红利资产获资金持续关注；医保工作将实行新上市药品首发价格形成机制，滚动推进耗材价格集中治理。",
       "tag": "快讯",
       "source": "东方财富",
-      "time": "09:41",
+      "time": "09:34",
       "impact": "neutral"
     },
     {
-      "title": "中央经济工作会议定调明年经济，其中一个重要部署，就是加快推进“六张网”规划建设，并提出引导金融机构加大对“六张网”建设等领域的支持力度。预计整个“十五五”期间，“六张网”投资总规模约26万亿元！这么大一笔投资，究竟要花到哪里？又会给我们的生活带来什么变化？“六张网”到底是什么先说“六张网”，分别是水网、新型电网、算力网、新一代通信网、城市地下管网和物流网。",
+      "title": "今天，《2026亚太知识竞争力指数》在上海发布。新加坡以146.51分蝉联第一，上海以136.77分从去年第三升至第二，香港以136.62分从去年第六升至第三。首尔、台湾、东京、北京、西澳大利亚、新南威尔士、江苏分列第四至第十位。这是该指数自2010年以来第17次发布，由上海市知识竞争力与区域发展研究中心、国际竞争力中心亚太分中心和上海交通大学安泰经济与管理学院联合研制。",
       "tag": "快讯",
       "source": "东方财富",
-      "time": "08:39",
+      "time": "09:30",
       "impact": "neutral"
     },
     {
-      "title": "原标题：财政部党组召开会议传达学习中央经济工作会议精神12月11日，财政部党组书记、部长蓝佛安主持召开党组会议，传达学习中央经济工作会议精神，研究财政部门贯彻落实工作。",
+      "title": "12月14日上午，《2026亚太知识竞争力指数》发布：新加坡继续蝉联第一，上海今年重返第二，中国香港从第六升至第三，首尔、中国台湾、东京、北京、西澳大利亚、新南威尔士和江苏分列第四到第十位——中国城市占据前十榜单席位半数。该指数由上海市知识竞争力与区域发展研究中心、国际竞争力中心亚太分中心和上海交通大学安泰经济与管理学院联合研制，今年是自2010年以来第17次发布。",
       "tag": "快讯",
       "source": "东方财富",
-      "time": "08:19",
+      "time": "09:30",
       "impact": "neutral"
     },
     {
-      "title": "作为世界第二大经济体，中国经济走向关乎着世界经济增长。2027年，中国经济怎么干？将给世界带来哪些机遇？12月9日至10日举行的中央经济工作会议，为国际社会提供了重要观察窗口。在这场被外界视为“中国年度经济政策风向标”的重要会议上，中共中央总书记、国家主席、中央军委主席习近平发表重要讲话，总结2026年经济工作，分析当前经济形势，部署2027年经济工作。",
+      "title": "深圳商报·读创客户端记者陈燕青12月11日，沪深北三大交易所同步发布《关于房地产企业发行公司债券有关事项的通知》，这意味着房企公司债发行正式重启。记者注意到，在此之前，已有首开股份、保利发展、华润置地、招商蛇口、中海地产等多家房企宣布发债。相关企业的融资路径有两条。存量方面，住宅房企可发债偿还存量债券，对住宅以外的其他房企及房企合并范围内的非房地产子公司同样适用。",
       "tag": "快讯",
       "source": "东方财富",
-      "time": "08:06",
+      "time": "09:27",
       "impact": "neutral"
     },
     {
-      "title": "国家统计局12月11日发布数据显示，2026年全国粮食产量约1.44万亿斤，较上年增加149.4亿斤，增长1.0%，再次实现高位增产，连续3年保持在1.4万亿斤以上。习近平总书记强调：“越是面对风险挑战，越要稳住农业，越要确保粮食和重要副食品安全。”如何看待“十五五”时期的首次全年粮食丰收？从种粮人到产能根基，再到新质生产力，从这三个视角观察，不断筑牢粮食安全根基。",
+      "title": "A股开盘，上证指数高开0.03%，深证成指高开0.65%，创业板指高开0.7%。游戏、AI PC、云计算板块高开。",
       "tag": "快讯",
       "source": "东方财富",
-      "time": "07:54",
+      "time": "09:26",
       "impact": "neutral"
     },
     {
-      "title": "央视网消息（新闻联播）：记者12月12日从国家发展改革委了解到，明年将实施好积极有为的宏观政策，重点围绕扩内需稳就业、促改革惠民生等方面推出多项举措。具体包括，加快培育和激发内需潜力，2027年将扎实推进“两重”建设，加快推进“十五五”规划109项重大工程和“六张网”规划建设，全面系统推进老旧水库改造提升，高质量实施“两新”政策。",
+      "title": "（1）央行与澳门金融管理局共同推动快速支付系统互联互通合作。（2）甲骨文于12月14日美股盘后公布2027财年第二财季业绩。（3）中证指数有限公司修订中证沪港深500指数等51条指数编制方案，相关修订于12月14日起实施。",
       "tag": "快讯",
       "source": "东方财富",
-      "time": "07:54",
+      "time": "08:14",
       "impact": "neutral"
     },
     {
-      "title": "新华社福州12月12日电题：从“一线”放宽到“一线”放开平潭开放融合增加新动力新华社记者李慧颖、宓盈婷财政部、海关总署和税务总局11日联合发布通知，优化调整平潭综合实验区货物进出口税收政策，从2027年1月1日起，平潭主岛实施货物“一线”放开、“二线”管住的税收政策。",
+      "title": "据中国地震台网正式测定：2026年12月14日5时13分在甘肃白银市会宁县发生5.8级地震，震中临近宁夏固原市西吉县，按照《宁夏回族自治区地震应急预案》有关规定，自治区防灾减灾救灾委员会办公室决定于2026年12月14日7时启动地震灾害四级应急响应。",
       "tag": "快讯",
       "source": "东方财富",
-      "time": "07:53",
+      "time": "09:12",
       "impact": "neutral"
     },
     {
-      "title": "今年前11个月，广东外贸进出口达10.81万亿元，创历史同期新高，成为全国首个外贸规模超10万亿元省份，较去年同期增长25.7%，占全国进出口总值的21.7%，同比提升0.8个百分点。月度规模连续6个月超万亿元。有进出口实绩的外贸企业达21.1万家，同比增加30.9%。机电产品贸易占比超七成，先进制造业的产业链优势持续释放。",
+      "title": "12月14日，公司回答表示，公司主要产品覆铜板是电子行业基础原材料，公司下游直接客户是PCB企业。",
       "tag": "快讯",
       "source": "东方财富",
-      "time": "07:44",
+      "time": "09:08",
       "impact": "neutral"
     }
   ],
   "sentimentIndex": {
-    "score": 46,
+    "score": 52,
     "label": "中性",
-    "upDownRatio": "2,029/1,985",
+    "upDownRatio": "3,557/1,221",
     "boardUpRatio": "0/0"
   },
   "capitalDecoder": [],
