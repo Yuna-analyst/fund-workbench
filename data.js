@@ -1,92 +1,92 @@
 // 基金分析工作台 - 数据层
 // 数据源: 腾讯行情 + 东方财富公开API
-// 自动生成于 2026-12-23 17:10:26
+// 自动生成于 2026-12-24 17:10:15
 // 交易日数据, 仅供参考
 window.fundData = {
-  "updateTime": "2026-12-23 17:10 · 收市",
+  "updateTime": "2026-12-24 17:10 · 收市",
   "marketStatus": "closed",
   "dataSource": "腾讯行情 + 东方财富",
-  "tradingDate": "2026-12-23",
+  "tradingDate": "2026-12-24",
   "indices": [
     {
       "name": "上证指数",
       "code": "000001",
-      "value": 3578.63,
-      "change": -24.43,
-      "changePct": "-0.68%",
-      "high": 3606.91,
-      "low": 3568.37,
-      "volume": 395535632.0,
-      "amount": 591529820000.0
+      "value": 3583.72,
+      "change": 5.09,
+      "changePct": "+0.14%",
+      "high": 3586.27,
+      "low": 3568.09,
+      "volume": 380765575.0,
+      "amount": 540369180000.0
     },
     {
       "name": "深证成指",
       "code": "399001",
-      "value": 10437.29,
-      "change": -184.08,
-      "changePct": "-1.73%",
-      "high": 10637.39,
-      "low": 10415.49,
-      "volume": 522800972.0,
-      "amount": 719487470000.0
+      "value": 10478.06,
+      "change": 40.77,
+      "changePct": "+0.39%",
+      "high": 10556.88,
+      "low": 10439.16,
+      "volume": 475444573.0,
+      "amount": 657901130000.0
     },
     {
       "name": "创业板指",
       "code": "399006",
-      "value": 2227.33,
-      "change": -57.51,
-      "changePct": "-2.52%",
-      "high": 2290.3,
-      "low": 2222.1,
-      "volume": 142916358.0,
-      "amount": 323208170000.0
+      "value": 2238.04,
+      "change": 10.71,
+      "changePct": "+0.48%",
+      "high": 2259.64,
+      "low": 2224.06,
+      "volume": 133765373.0,
+      "amount": 297556630000.0
     },
     {
       "name": "科创50",
       "code": "000688",
-      "value": 1246.21,
-      "change": -34.14,
-      "changePct": "-2.67%",
-      "high": 1289.87,
-      "low": 1242.98,
-      "volume": 9946378.0,
-      "amount": 79080740000.0
+      "value": 1263.06,
+      "change": 16.85,
+      "changePct": "+1.35%",
+      "high": 1266.48,
+      "low": 1233.85,
+      "volume": 9299192.0,
+      "amount": 73070260000.0
     },
     {
       "name": "沪深300",
       "code": "000300",
-      "value": 3929.45,
-      "change": -27.1,
-      "changePct": "-0.68%",
-      "high": 3964.73,
-      "low": 3915.95,
-      "volume": 144927674.0,
-      "amount": 366023440000.0
+      "value": 3929.5,
+      "change": 0.05,
+      "changePct": "+0.00%",
+      "high": 3936.96,
+      "low": 3915.14,
+      "volume": 127370797.0,
+      "amount": 311025880000.0
     },
     {
       "name": "中证500",
       "code": "000905",
-      "value": 6376.7,
-      "change": -108.48,
-      "changePct": "-1.67%",
-      "high": 6490.44,
-      "low": 6362.81,
-      "volume": 117686067.0,
-      "amount": 206568840000.0
+      "value": 6411.65,
+      "change": 34.95,
+      "changePct": "+0.55%",
+      "high": 6453.49,
+      "low": 6374.5,
+      "volume": 122491339.0,
+      "amount": 195938800000.0
     }
   ],
   "marketKPIs": {
     "totalAmount": {
-      "val": "2.29万亿",
+      "val": "2.08万亿",
       "label": "成交额",
-      "rawAmount": 2285898480000.0,
+      "rawAmount": 2075861880000.0,
       "change": ""
     },
     "upDown": {
-      "val": "1,673/2,163",
+      "val": "3,388/1,306",
       "label": "涨/跌家数",
-      "rawUp": 1673,
-      "rawDown": 2163,
+      "rawUp": 3388,
+      "rawDown": 1306,
       "change": ""
     },
     "northFlow": {
@@ -100,15 +100,15 @@ window.fundData = {
     }
   },
   "capitalFlow": {
-    "totalInflow": 3.6,
+    "totalInflow": 12.93,
     "totalOutflow": 0,
-    "netFlow": 3.6,
+    "netFlow": 12.93,
     "netFlowTrend": [
-      0.72,
-      1.44,
-      2.16,
-      2.88,
-      3.6
+      2.59,
+      5.17,
+      7.76,
+      10.34,
+      12.93
     ],
     "northBound": {
       "net": 0.0,
@@ -127,421 +127,421 @@ window.fundData = {
   },
   "sectorFlow": [
     {
-      "name": "银行",
-      "inflow": 3.51,
-      "pct": 1.33
+      "name": "通信",
+      "inflow": 4.2,
+      "pct": 0.53
     },
     {
-      "name": "煤炭",
-      "inflow": 1.01,
-      "pct": 0.49
+      "name": "半导体",
+      "inflow": 2.55,
+      "pct": 0.8
     },
     {
-      "name": "基建",
-      "inflow": -0.01,
-      "pct": -0.1
+      "name": "5G",
+      "inflow": 1.32,
+      "pct": 0.68
     },
     {
-      "name": "计算机",
-      "inflow": -0.04,
-      "pct": -2.22
-    },
-    {
-      "name": "食品",
-      "inflow": -0.08,
-      "pct": -0.54
-    },
-    {
-      "name": "农业",
-      "inflow": -0.09,
-      "pct": -0.28
-    },
-    {
-      "name": "钢铁",
-      "inflow": -0.14,
-      "pct": -1.88
-    },
-    {
-      "name": "游戏",
-      "inflow": -0.17,
-      "pct": -0.54
-    },
-    {
-      "name": "新能源",
-      "inflow": -0.17,
-      "pct": -1.58
-    },
-    {
-      "name": "家电",
-      "inflow": -0.22,
-      "pct": -0.92
-    },
-    {
-      "name": "地产",
-      "inflow": -0.28,
-      "pct": -2.1
-    },
-    {
-      "name": "新能源车",
-      "inflow": -0.35,
-      "pct": -1.45
-    },
-    {
-      "name": "光伏",
-      "inflow": -0.42,
-      "pct": -1.88
-    },
-    {
-      "name": "传媒",
-      "inflow": -0.47,
-      "pct": -0.27
-    },
-    {
-      "name": "医药",
-      "inflow": -0.67,
-      "pct": -0.52
-    },
-    {
-      "name": "有色",
-      "inflow": -0.91,
-      "pct": -1.06
+      "name": "芯片",
+      "inflow": 1.13,
+      "pct": 0.87
     },
     {
       "name": "医疗",
-      "inflow": -0.92,
-      "pct": -1.17
-    },
-    {
-      "name": "券商",
-      "inflow": -1.13,
-      "pct": -0.44
+      "inflow": 1.02,
+      "pct": 1.18
     },
     {
       "name": "创新药",
-      "inflow": -1.18,
-      "pct": -1.14
+      "inflow": 0.81,
+      "pct": 0.38
     },
     {
-      "name": "白酒",
-      "inflow": -2.03,
-      "pct": -0.42
+      "name": "医药",
+      "inflow": 0.68,
+      "pct": 0.26
+    },
+    {
+      "name": "军工",
+      "inflow": 0.54,
+      "pct": 0.21
+    },
+    {
+      "name": "传媒",
+      "inflow": 0.45,
+      "pct": 0.8
+    },
+    {
+      "name": "新能源车",
+      "inflow": 0.23,
+      "pct": 0.9
+    },
+    {
+      "name": "云计算",
+      "inflow": 0.19,
+      "pct": 1.54
+    },
+    {
+      "name": "人工智能",
+      "inflow": 0.16,
+      "pct": 0.94
+    },
+    {
+      "name": "钢铁",
+      "inflow": 0.16,
+      "pct": 0.4
+    },
+    {
+      "name": "家电",
+      "inflow": 0.1,
+      "pct": 0.43
+    },
+    {
+      "name": "电子",
+      "inflow": 0.09,
+      "pct": 1.05
+    },
+    {
+      "name": "计算机",
+      "inflow": 0.04,
+      "pct": 1.44
+    },
+    {
+      "name": "基建",
+      "inflow": 0.01,
+      "pct": 0.42
+    },
+    {
+      "name": "游戏",
+      "inflow": 0.0,
+      "pct": 0.0
+    },
+    {
+      "name": "新能源",
+      "inflow": -0.15,
+      "pct": -0.06
+    },
+    {
+      "name": "光伏",
+      "inflow": -0.29,
+      "pct": -0.16
     }
   ],
   "sectors": [
     {
-      "name": "银行",
-      "code": "512800",
-      "price": 0.911,
-      "changePct": 1.33,
-      "change": 0.012,
-      "turnover": 11.69
+      "name": "云计算",
+      "code": "516510",
+      "price": 1.389,
+      "changePct": 1.54,
+      "change": 0.021,
+      "turnover": 0.63
     },
     {
-      "name": "煤炭",
-      "code": "515220",
-      "price": 1.221,
-      "changePct": 0.49,
+      "name": "计算机",
+      "code": "512720",
+      "price": 0.983,
+      "changePct": 1.44,
+      "change": 0.014,
+      "turnover": 0.13
+    },
+    {
+      "name": "医疗",
+      "code": "512170",
+      "price": 0.343,
+      "changePct": 1.18,
+      "change": 0.004,
+      "turnover": 3.39
+    },
+    {
+      "name": "电子",
+      "code": "515260",
+      "price": 0.58,
+      "changePct": 1.05,
       "change": 0.006,
-      "turnover": 3.37
+      "turnover": 0.3
     },
     {
-      "name": "基建",
-      "code": "516950",
-      "price": 0.954,
-      "changePct": -0.1,
-      "change": -0.001,
-      "turnover": 0.02
+      "name": "人工智能",
+      "code": "515980",
+      "price": 0.752,
+      "changePct": 0.94,
+      "change": 0.007,
+      "turnover": 0.54
+    },
+    {
+      "name": "新能源车",
+      "code": "515030",
+      "price": 1.232,
+      "changePct": 0.9,
+      "change": 0.011,
+      "turnover": 0.77
+    },
+    {
+      "name": "芯片",
+      "code": "159995",
+      "price": 0.815,
+      "changePct": 0.87,
+      "change": 0.007,
+      "turnover": 3.76
+    },
+    {
+      "name": "半导体",
+      "code": "512480",
+      "price": 0.752,
+      "changePct": 0.8,
+      "change": 0.006,
+      "turnover": 8.51
     },
     {
       "name": "传媒",
       "code": "512980",
-      "price": 0.751,
-      "changePct": -0.27,
-      "change": -0.002,
-      "turnover": 1.56
+      "price": 0.757,
+      "changePct": 0.8,
+      "change": 0.006,
+      "turnover": 1.5
     },
     {
-      "name": "农业",
-      "code": "159825",
-      "price": 0.717,
-      "changePct": -0.28,
-      "change": -0.002,
-      "turnover": 0.3
+      "name": "5G",
+      "code": "515050",
+      "price": 0.59,
+      "changePct": 0.68,
+      "change": 0.004,
+      "turnover": 4.39
     },
     {
-      "name": "白酒",
-      "code": "512690",
-      "price": 0.473,
-      "changePct": -0.42,
-      "change": -0.002,
-      "turnover": 6.77
+      "name": "通信",
+      "code": "515880",
+      "price": 0.378,
+      "changePct": 0.53,
+      "change": 0.002,
+      "turnover": 14.01
     },
     {
-      "name": "券商",
-      "code": "512000",
-      "price": 0.457,
-      "changePct": -0.44,
-      "change": -0.002,
-      "turnover": 3.77
+      "name": "家电",
+      "code": "159996",
+      "price": 1.412,
+      "changePct": 0.43,
+      "change": 0.006,
+      "turnover": 0.34
+    },
+    {
+      "name": "基建",
+      "code": "516950",
+      "price": 0.958,
+      "changePct": 0.42,
+      "change": 0.004,
+      "turnover": 0.02
+    },
+    {
+      "name": "钢铁",
+      "code": "515210",
+      "price": 0.993,
+      "changePct": 0.4,
+      "change": 0.004,
+      "turnover": 0.53
+    },
+    {
+      "name": "创新药",
+      "code": "159992",
+      "price": 0.783,
+      "changePct": 0.38,
+      "change": 0.003,
+      "turnover": 2.69
     },
     {
       "name": "医药",
       "code": "512010",
-      "price": 0.383,
-      "changePct": -0.52,
-      "change": -0.002,
-      "turnover": 2.22
+      "price": 0.384,
+      "changePct": 0.26,
+      "change": 0.001,
+      "turnover": 2.28
+    },
+    {
+      "name": "军工",
+      "code": "512660",
+      "price": 0.942,
+      "changePct": 0.21,
+      "change": 0.002,
+      "turnover": 1.8
     },
     {
       "name": "游戏",
       "code": "516010",
       "price": 0.917,
-      "changePct": -0.54,
-      "change": -0.005,
-      "turnover": 0.55
-    },
-    {
-      "name": "食品",
-      "code": "515710",
-      "price": 0.548,
-      "changePct": -0.54,
-      "change": -0.003,
-      "turnover": 0.26
-    },
-    {
-      "name": "家电",
-      "code": "159996",
-      "price": 1.406,
-      "changePct": -0.92,
-      "change": -0.013,
-      "turnover": 0.75
-    },
-    {
-      "name": "有色",
-      "code": "512400",
-      "price": 1.308,
-      "changePct": -1.06,
-      "change": -0.014,
-      "turnover": 3.04
-    },
-    {
-      "name": "创新药",
-      "code": "159992",
-      "price": 0.78,
-      "changePct": -1.14,
-      "change": -0.009,
-      "turnover": 3.93
-    },
-    {
-      "name": "医疗",
-      "code": "512170",
-      "price": 0.339,
-      "changePct": -1.17,
-      "change": -0.004,
-      "turnover": 3.08
-    },
-    {
-      "name": "新能源车",
-      "code": "515030",
-      "price": 1.221,
-      "changePct": -1.45,
-      "change": -0.018,
-      "turnover": 1.17
+      "changePct": 0.0,
+      "change": 0.0,
+      "turnover": 0.59
     },
     {
       "name": "新能源",
       "code": "516160",
-      "price": 1.801,
-      "changePct": -1.58,
-      "change": -0.029,
-      "turnover": 0.58
-    },
-    {
-      "name": "钢铁",
-      "code": "515210",
-      "price": 0.989,
-      "changePct": -1.88,
-      "change": -0.019,
-      "turnover": 0.45
+      "price": 1.8,
+      "changePct": -0.06,
+      "change": -0.001,
+      "turnover": 0.49
     },
     {
       "name": "光伏",
       "code": "515790",
-      "price": 0.627,
-      "changePct": -1.88,
-      "change": -0.012,
-      "turnover": 1.39
+      "price": 0.626,
+      "changePct": -0.16,
+      "change": -0.001,
+      "turnover": 0.97
+    },
+    {
+      "name": "券商",
+      "code": "512000",
+      "price": 0.456,
+      "changePct": -0.22,
+      "change": -0.001,
+      "turnover": 3.99
+    },
+    {
+      "name": "银行",
+      "code": "512800",
+      "price": 0.908,
+      "changePct": -0.33,
+      "change": -0.003,
+      "turnover": 8.96
     },
     {
       "name": "地产",
       "code": "512200",
-      "price": 1.024,
-      "changePct": -2.1,
-      "change": -0.022,
-      "turnover": 0.94
+      "price": 1.02,
+      "changePct": -0.39,
+      "change": -0.004,
+      "turnover": 1.98
     },
     {
-      "name": "计算机",
-      "code": "512720",
-      "price": 0.969,
-      "changePct": -2.22,
-      "change": -0.022,
-      "turnover": 0.14
+      "name": "有色",
+      "code": "512400",
+      "price": 1.301,
+      "changePct": -0.54,
+      "change": -0.007,
+      "turnover": 2.32
     },
     {
-      "name": "军工",
-      "code": "512660",
-      "price": 0.94,
-      "changePct": -2.29,
-      "change": -0.022,
-      "turnover": 1.67
+      "name": "食品",
+      "code": "515710",
+      "price": 0.545,
+      "changePct": -0.55,
+      "change": -0.003,
+      "turnover": 0.18
     },
     {
-      "name": "半导体",
-      "code": "512480",
-      "price": 0.746,
-      "changePct": -2.74,
-      "change": -0.021,
-      "turnover": 9.77
+      "name": "农业",
+      "code": "159825",
+      "price": 0.712,
+      "changePct": -0.7,
+      "change": -0.005,
+      "turnover": 0.29
     },
     {
-      "name": "芯片",
-      "code": "159995",
-      "price": 0.808,
-      "changePct": -2.77,
-      "change": -0.023,
-      "turnover": 4.94
+      "name": "白酒",
+      "code": "512690",
+      "price": 0.469,
+      "changePct": -0.85,
+      "change": -0.004,
+      "turnover": 4.68
     },
     {
-      "name": "云计算",
-      "code": "516510",
-      "price": 1.368,
-      "changePct": -2.84,
-      "change": -0.04,
-      "turnover": 0.71
-    },
-    {
-      "name": "电子",
-      "code": "515260",
-      "price": 0.574,
-      "changePct": -2.88,
-      "change": -0.017,
-      "turnover": 0.59
-    },
-    {
-      "name": "人工智能",
-      "code": "515980",
-      "price": 0.745,
-      "changePct": -2.99,
-      "change": -0.023,
-      "turnover": 1.06
-    },
-    {
-      "name": "通信",
-      "code": "515880",
-      "price": 0.376,
-      "changePct": -4.33,
-      "change": -0.017,
-      "turnover": 21.47
-    },
-    {
-      "name": "5G",
-      "code": "515050",
-      "price": 0.586,
-      "changePct": -4.4,
-      "change": -0.027,
-      "turnover": 5.65
+      "name": "煤炭",
+      "code": "515220",
+      "price": 1.205,
+      "changePct": -1.31,
+      "change": -0.016,
+      "turnover": 4.15
     }
   ],
   "etfFlow": [
     {
-      "name": "新能源ETF",
-      "code": "516160",
-      "price": 1.801,
-      "changePct": -1.58,
-      "amount": 0.58,
-      "netFlow": -0.15
-    },
-    {
-      "name": "医药ETF",
-      "code": "512010",
-      "price": 0.383,
-      "changePct": -0.52,
-      "amount": 2.22,
-      "netFlow": -0.56
-    },
-    {
-      "name": "券商ETF",
-      "code": "512000",
-      "price": 0.457,
-      "changePct": -0.44,
-      "amount": 3.77,
-      "netFlow": -0.94
-    },
-    {
-      "name": "半导体ETF",
-      "code": "512480",
-      "price": 0.746,
-      "changePct": -2.74,
-      "amount": 9.77,
-      "netFlow": -2.44
-    },
-    {
-      "name": "沪深300ETF",
-      "code": "159919",
-      "price": 4.182,
-      "changePct": -0.64,
-      "amount": 10.59,
-      "netFlow": -2.65
-    },
-    {
-      "name": "上证50ETF",
-      "code": "510050",
-      "price": 2.838,
-      "changePct": -0.07,
-      "amount": 27.85,
-      "netFlow": -6.96
-    },
-    {
-      "name": "中证500ETF",
-      "code": "510500",
-      "price": 6.412,
-      "changePct": -1.72,
-      "amount": 29.17,
-      "netFlow": -7.29
-    },
-    {
       "name": "沪深300ETF",
       "code": "510300",
-      "price": 4.003,
-      "changePct": -0.72,
-      "amount": 58.32,
-      "netFlow": -14.58
+      "price": 4.006,
+      "changePct": 0.07,
+      "amount": 83.35,
+      "netFlow": 20.84
     },
     {
       "name": "科创50ETF",
       "code": "588000",
-      "price": 1.317,
-      "changePct": -2.66,
-      "amount": 80.21,
-      "netFlow": -20.05
+      "price": 1.336,
+      "changePct": 1.44,
+      "amount": 80.18,
+      "netFlow": 20.05
+    },
+    {
+      "name": "中证500ETF",
+      "code": "510500",
+      "price": 6.447,
+      "changePct": 0.55,
+      "amount": 16.41,
+      "netFlow": 4.1
+    },
+    {
+      "name": "半导体ETF",
+      "code": "512480",
+      "price": 0.752,
+      "changePct": 0.8,
+      "amount": 8.51,
+      "netFlow": 2.13
+    },
+    {
+      "name": "医药ETF",
+      "code": "512010",
+      "price": 0.384,
+      "changePct": 0.26,
+      "amount": 2.28,
+      "netFlow": 0.57
+    },
+    {
+      "name": "新能源ETF",
+      "code": "516160",
+      "price": 1.8,
+      "changePct": -0.06,
+      "amount": 0.49,
+      "netFlow": -0.12
+    },
+    {
+      "name": "券商ETF",
+      "code": "512000",
+      "price": 0.456,
+      "changePct": -0.22,
+      "amount": 3.99,
+      "netFlow": -1.0
+    },
+    {
+      "name": "沪深300ETF",
+      "code": "159919",
+      "price": 4.177,
+      "changePct": -0.12,
+      "amount": 7.57,
+      "netFlow": -1.89
     },
     {
       "name": "沪深300ETF",
       "code": "510310",
-      "price": 3.892,
-      "changePct": -0.71,
-      "amount": 162.54,
-      "netFlow": -40.64
+      "price": 3.888,
+      "changePct": -0.1,
+      "amount": 8.67,
+      "netFlow": -2.17
+    },
+    {
+      "name": "上证50ETF",
+      "code": "510050",
+      "price": 2.83,
+      "changePct": -0.28,
+      "amount": 17.71,
+      "netFlow": -4.43
     }
   ],
   "nationalTeamETF": [
     {
       "name": "华泰柏瑞沪深300ETF",
       "code": "510300",
-      "price": 4.003,
-      "changePct": -0.72,
-      "amount": 58.32,
+      "price": 4.006,
+      "changePct": 0.07,
+      "amount": 83.35,
       "share": "--",
       "shareChange": "--",
       "status": "正常"
@@ -549,9 +549,9 @@ window.fundData = {
     {
       "name": "华夏上证50ETF",
       "code": "510050",
-      "price": 2.838,
-      "changePct": -0.07,
-      "amount": 27.85,
+      "price": 2.83,
+      "changePct": -0.28,
+      "amount": 17.71,
       "share": "--",
       "shareChange": "--",
       "status": "正常"
@@ -559,9 +559,9 @@ window.fundData = {
     {
       "name": "南方中证500ETF",
       "code": "510500",
-      "price": 6.412,
-      "changePct": -1.72,
-      "amount": 29.17,
+      "price": 6.447,
+      "changePct": 0.55,
+      "amount": 16.41,
       "share": "--",
       "shareChange": "--",
       "status": "正常"
@@ -569,9 +569,9 @@ window.fundData = {
     {
       "name": "嘉实沪深300ETF",
       "code": "159919",
-      "price": 4.182,
-      "changePct": -0.64,
-      "amount": 10.59,
+      "price": 4.177,
+      "changePct": -0.12,
+      "amount": 7.57,
       "share": "--",
       "shareChange": "--",
       "status": "正常"
@@ -579,9 +579,9 @@ window.fundData = {
     {
       "name": "易方达沪深300ETF",
       "code": "510310",
-      "price": 3.892,
-      "changePct": -0.71,
-      "amount": 162.54,
+      "price": 3.888,
+      "changePct": -0.1,
+      "amount": 8.67,
       "share": "--",
       "shareChange": "--",
       "status": "正常"
@@ -589,15 +589,85 @@ window.fundData = {
   ],
   "sectorCrowding": [
     {
-      "name": "银行",
-      "turnover": 11.69,
+      "name": "云计算",
+      "turnover": 0.63,
+      "percentile": 25,
+      "level": "低",
+      "status": "低拥挤"
+    },
+    {
+      "name": "计算机",
+      "turnover": 0.13,
+      "percentile": 25,
+      "level": "低",
+      "status": "低拥挤"
+    },
+    {
+      "name": "医疗",
+      "turnover": 3.39,
+      "percentile": 25,
+      "level": "低",
+      "status": "低拥挤"
+    },
+    {
+      "name": "电子",
+      "turnover": 0.3,
+      "percentile": 25,
+      "level": "低",
+      "status": "低拥挤"
+    },
+    {
+      "name": "人工智能",
+      "turnover": 0.54,
+      "percentile": 25,
+      "level": "低",
+      "status": "低拥挤"
+    },
+    {
+      "name": "新能源车",
+      "turnover": 0.77,
+      "percentile": 25,
+      "level": "低",
+      "status": "低拥挤"
+    },
+    {
+      "name": "芯片",
+      "turnover": 3.76,
+      "percentile": 25,
+      "level": "低",
+      "status": "低拥挤"
+    },
+    {
+      "name": "半导体",
+      "turnover": 8.51,
+      "percentile": 25,
+      "level": "低",
+      "status": "低拥挤"
+    },
+    {
+      "name": "传媒",
+      "turnover": 1.5,
+      "percentile": 25,
+      "level": "低",
+      "status": "低拥挤"
+    },
+    {
+      "name": "5G",
+      "turnover": 4.39,
+      "percentile": 25,
+      "level": "低",
+      "status": "低拥挤"
+    },
+    {
+      "name": "通信",
+      "turnover": 14.01,
       "percentile": 55,
       "level": "中",
       "status": "适中"
     },
     {
-      "name": "煤炭",
-      "turnover": 3.37,
+      "name": "家电",
+      "turnover": 0.34,
       "percentile": 25,
       "level": "低",
       "status": "低拥挤"
@@ -610,120 +680,50 @@ window.fundData = {
       "status": "低拥挤"
     },
     {
-      "name": "传媒",
-      "turnover": 1.56,
-      "percentile": 25,
-      "level": "低",
-      "status": "低拥挤"
-    },
-    {
-      "name": "农业",
-      "turnover": 0.3,
-      "percentile": 25,
-      "level": "低",
-      "status": "低拥挤"
-    },
-    {
-      "name": "白酒",
-      "turnover": 6.77,
-      "percentile": 25,
-      "level": "低",
-      "status": "低拥挤"
-    },
-    {
-      "name": "券商",
-      "turnover": 3.77,
-      "percentile": 25,
-      "level": "低",
-      "status": "低拥挤"
-    },
-    {
-      "name": "医药",
-      "turnover": 2.22,
-      "percentile": 25,
-      "level": "低",
-      "status": "低拥挤"
-    },
-    {
-      "name": "游戏",
-      "turnover": 0.55,
-      "percentile": 25,
-      "level": "低",
-      "status": "低拥挤"
-    },
-    {
-      "name": "食品",
-      "turnover": 0.26,
-      "percentile": 25,
-      "level": "低",
-      "status": "低拥挤"
-    },
-    {
-      "name": "家电",
-      "turnover": 0.75,
-      "percentile": 25,
-      "level": "低",
-      "status": "低拥挤"
-    },
-    {
-      "name": "有色",
-      "turnover": 3.04,
+      "name": "钢铁",
+      "turnover": 0.53,
       "percentile": 25,
       "level": "低",
       "status": "低拥挤"
     },
     {
       "name": "创新药",
-      "turnover": 3.93,
+      "turnover": 2.69,
       "percentile": 25,
       "level": "低",
       "status": "低拥挤"
     },
     {
-      "name": "医疗",
-      "turnover": 3.08,
+      "name": "医药",
+      "turnover": 2.28,
       "percentile": 25,
       "level": "低",
       "status": "低拥挤"
     },
     {
-      "name": "新能源车",
-      "turnover": 1.17,
+      "name": "军工",
+      "turnover": 1.8,
+      "percentile": 25,
+      "level": "低",
+      "status": "低拥挤"
+    },
+    {
+      "name": "游戏",
+      "turnover": 0.59,
       "percentile": 25,
       "level": "低",
       "status": "低拥挤"
     },
     {
       "name": "新能源",
-      "turnover": 0.58,
-      "percentile": 25,
-      "level": "低",
-      "status": "低拥挤"
-    },
-    {
-      "name": "钢铁",
-      "turnover": 0.45,
+      "turnover": 0.49,
       "percentile": 25,
       "level": "低",
       "status": "低拥挤"
     },
     {
       "name": "光伏",
-      "turnover": 1.39,
-      "percentile": 25,
-      "level": "低",
-      "status": "低拥挤"
-    },
-    {
-      "name": "地产",
-      "turnover": 0.94,
-      "percentile": 25,
-      "level": "低",
-      "status": "低拥挤"
-    },
-    {
-      "name": "计算机",
-      "turnover": 0.14,
+      "turnover": 0.97,
       "percentile": 25,
       "level": "低",
       "status": "低拥挤"
@@ -734,1270 +734,1123 @@ window.fundData = {
       "code": "671030",
       "name": "西部利得事件驱动股票A",
       "type": "股票型",
-      "nav": 3.9676,
-      "ret1w": -2.27,
-      "ret1m": -2.74,
-      "ret3m": 11.58,
-      "ret6m": -17.03,
-      "ret1y": -20.66,
-      "ret2y": 2.7,
-      "ret3y": 64.37
+      "nav": 4.1401,
+      "ret1w": 4.35,
+      "ret1m": 1.06,
+      "ret3m": 14.49,
+      "ret6m": -11.48,
+      "ret1y": -17.87,
+      "ret2y": 5.39,
+      "ret3y": 68.63
     },
     {
       "code": "580008",
       "name": "东吴新产业精选股票A",
       "type": "股票型",
-      "nav": 2.5073,
-      "ret1w": -2.81,
-      "ret1m": -7.94,
-      "ret3m": -4.41,
-      "ret6m": -40.46,
-      "ret1y": -49.88,
-      "ret2y": -36.26,
-      "ret3y": -7.87
+      "nav": 2.1146,
+      "ret1w": 0.63,
+      "ret1m": -8.29,
+      "ret3m": -4.76,
+      "ret6m": -38.11,
+      "ret1y": -50.75,
+      "ret2y": -36.45,
+      "ret3y": -7.89
     },
     {
       "code": "540010",
       "name": "汇丰晋信科技先锋股票",
       "type": "股票型",
-      "nav": 3.0279,
-      "ret1w": -4.72,
-      "ret1m": -14.19,
-      "ret3m": 1.94,
-      "ret6m": -50.72,
-      "ret1y": -55.75,
-      "ret2y": -18.27,
-      "ret3y": 55.09
+      "nav": 3.0397,
+      "ret1w": 0.39,
+      "ret1m": -15.14,
+      "ret3m": 2.61,
+      "ret6m": -48.94,
+      "ret1y": -56.84,
+      "ret2y": -19.1,
+      "ret3y": 54.39
     },
     {
       "code": "540009",
       "name": "汇丰晋信消费红利股票",
       "type": "股票型",
-      "nav": 0.8052,
-      "ret1w": -0.37,
-      "ret1m": 0.02,
-      "ret3m": 4.33,
-      "ret6m": 15.96,
-      "ret1y": 24.32,
-      "ret2y": 1.07,
-      "ret3y": 5.12
+      "nav": 0.7996,
+      "ret1w": -0.7,
+      "ret1m": -0.05,
+      "ret3m": 3.52,
+      "ret6m": 15.42,
+      "ret1y": 24.57,
+      "ret2y": 0.68,
+      "ret3y": 3.11
     },
     {
       "code": "540008",
       "name": "汇丰晋信低碳先锋股票A",
       "type": "股票型",
-      "nav": 1.7739,
-      "ret1w": -2.05,
-      "ret1m": -3.62,
-      "ret3m": -2.57,
-      "ret6m": -11.72,
-      "ret1y": -24.82,
-      "ret2y": -33.95,
-      "ret3y": -22.76
+      "nav": 1.7626,
+      "ret1w": -0.64,
+      "ret1m": -2.29,
+      "ret3m": -2.68,
+      "ret6m": -10.56,
+      "ret1y": -24.89,
+      "ret2y": -35.84,
+      "ret3y": -24.46
     },
     {
       "code": "540007",
       "name": "汇丰晋信中小盘股票",
       "type": "股票型",
-      "nav": 2.4278,
-      "ret1w": -2.03,
-      "ret1m": -2.73,
-      "ret3m": -1.39,
-      "ret6m": -10.41,
-      "ret1y": -14.15,
-      "ret2y": -31.13,
-      "ret3y": 2.15
+      "nav": 2.4211,
+      "ret1w": -0.28,
+      "ret1m": -2.39,
+      "ret3m": -1.15,
+      "ret6m": -9.48,
+      "ret1y": -14.22,
+      "ret2y": -31.81,
+      "ret3y": 0.92
     },
     {
       "code": "540006",
       "name": "汇丰晋信大盘股票A",
       "type": "股票型",
-      "nav": 5.2677,
-      "ret1w": 0.0,
-      "ret1m": -0.46,
+      "nav": 5.277,
+      "ret1w": 0.18,
+      "ret1m": 0.15,
       "ret3m": 1.2,
-      "ret6m": -1.4,
-      "ret1y": 2.12,
-      "ret2y": -2.15,
-      "ret3y": 29.3
+      "ret6m": -0.15,
+      "ret1y": 3.3,
+      "ret2y": -2.69,
+      "ret3y": 28.03
     },
     {
       "code": "519975",
       "name": "长信量化中小盘股票A",
       "type": "股票型",
-      "nav": 1.642,
-      "ret1w": -1.5,
-      "ret1m": -1.08,
-      "ret3m": 6.55,
-      "ret6m": -17.86,
-      "ret1y": -24.85,
-      "ret2y": -10.18,
-      "ret3y": 21.27
+      "nav": 1.663,
+      "ret1w": 1.28,
+      "ret1m": -0.18,
+      "ret3m": 8.27,
+      "ret6m": -14.94,
+      "ret1y": -25.09,
+      "ret2y": -10.11,
+      "ret3y": 20.86
     },
     {
       "code": "519965",
       "name": "长信量化多策略股票A",
       "type": "股票型",
-      "nav": 1.0816,
-      "ret1w": -1.7,
-      "ret1m": -3.04,
-      "ret3m": 1.24,
-      "ret6m": -20.65,
-      "ret1y": -26.64,
-      "ret2y": -14.87,
-      "ret3y": 2.81
+      "nav": 1.0863,
+      "ret1w": 0.43,
+      "ret1m": -2.85,
+      "ret3m": 1.8,
+      "ret6m": -18.51,
+      "ret1y": -27.57,
+      "ret2y": -15.19,
+      "ret3y": 2.07
     },
     {
       "code": "519935",
       "name": "长信创新驱动股票A",
       "type": "股票型",
-      "nav": 2.421,
-      "ret1w": -1.55,
-      "ret1m": -3.0,
-      "ret3m": 0.21,
-      "ret6m": -30.55,
-      "ret1y": -39.49,
-      "ret2y": -0.53,
-      "ret3y": 92.45
+      "nav": 2.451,
+      "ret1w": 1.24,
+      "ret1m": -2.35,
+      "ret3m": 1.07,
+      "ret6m": -27.85,
+      "ret1y": -40.61,
+      "ret2y": -0.2,
+      "ret3y": 93.14
     },
     {
       "code": "519714",
       "name": "交银消费新驱动股票A",
       "type": "股票型",
-      "nav": 1.232,
-      "ret1w": -0.32,
-      "ret1m": 1.15,
-      "ret3m": 6.76,
-      "ret6m": 12.1,
-      "ret1y": 22.1,
-      "ret2y": 0.24,
-      "ret3y": -3.22
+      "nav": 1.223,
+      "ret1w": -0.73,
+      "ret1m": 1.07,
+      "ret3m": 6.35,
+      "ret6m": 12.93,
+      "ret1y": 21.93,
+      "ret2y": -0.16,
+      "ret3y": -4.75
     },
     {
       "code": "519673",
       "name": "银河康乐股票A",
       "type": "股票型",
-      "nav": 2.13,
-      "ret1w": -1.93,
-      "ret1m": 1.14,
-      "ret3m": 4.36,
-      "ret6m": -13.56,
-      "ret1y": -6.99,
-      "ret2y": -13.06,
-      "ret3y": 1.0
+      "nav": 2.152,
+      "ret1w": 1.03,
+      "ret1m": 1.03,
+      "ret3m": 7.12,
+      "ret6m": -11.51,
+      "ret1y": -4.95,
+      "ret2y": -12.56,
+      "ret3y": 1.7
     },
     {
       "code": "519606",
       "name": "国泰金鑫股票A",
       "type": "股票型",
-      "nav": 1.2187,
-      "ret1w": -2.42,
-      "ret1m": -10.54,
-      "ret3m": 3.25,
-      "ret6m": -31.33,
-      "ret1y": -51.23,
-      "ret2y": -60.67,
-      "ret3y": -38.77
+      "nav": 1.2246,
+      "ret1w": 0.48,
+      "ret1m": -8.58,
+      "ret3m": 2.13,
+      "ret6m": -29.01,
+      "ret1y": -52.75,
+      "ret2y": -61.05,
+      "ret3y": -39.27
     },
     {
       "code": "519193",
       "name": "万家消费成长A",
       "type": "股票型",
-      "nav": 1.9322,
-      "ret1w": -0.36,
-      "ret1m": 0.05,
-      "ret3m": 3.34,
-      "ret6m": 1.77,
-      "ret1y": 5.96,
-      "ret2y": -3.6,
-      "ret3y": 0.48
+      "nav": 1.9213,
+      "ret1w": -0.56,
+      "ret1m": 0.16,
+      "ret3m": 2.8,
+      "ret6m": 2.64,
+      "ret1y": 5.02,
+      "ret2y": -3.78,
+      "ret3y": -1.43
     },
     {
       "code": "501219",
       "name": "华夏智胜先锋股票(LOF)A",
       "type": "股票型",
-      "nav": 1.3813,
-      "ret1w": -1.65,
-      "ret1m": -2.59,
-      "ret3m": 3.9,
-      "ret6m": -18.83,
-      "ret1y": -24.21,
-      "ret2y": -12.23,
-      "ret3y": 17.22
+      "nav": 1.3853,
+      "ret1w": 0.29,
+      "ret1m": -2.62,
+      "ret3m": 4.29,
+      "ret6m": -17.21,
+      "ret1y": -24.51,
+      "ret2y": -12.77,
+      "ret3y": 16.27
     },
     {
       "code": "501201",
       "name": "红土创新科技创新股票(LOF)A",
       "type": "股票型",
-      "nav": 1.2978,
-      "ret1w": -3.95,
-      "ret1m": -9.62,
-      "ret3m": 3.37,
-      "ret6m": -47.48,
-      "ret1y": -61.24,
-      "ret2y": -16.91,
-      "ret3y": 35.27
+      "nav": 1.3199,
+      "ret1w": 1.7,
+      "ret1m": -8.56,
+      "ret3m": 4.46,
+      "ret6m": -44.73,
+      "ret1y": -62.02,
+      "ret2y": -16.1,
+      "ret3y": 36.72
     },
     {
       "code": "450009",
       "name": "国富中小盘股票A",
       "type": "股票型",
-      "nav": 2.6577,
-      "ret1w": -0.01,
-      "ret1m": 0.47,
-      "ret3m": 5.28,
-      "ret6m": 2.05,
-      "ret1y": 8.13,
-      "ret2y": -0.14,
-      "ret3y": 9.9
+      "nav": 2.6545,
+      "ret1w": -0.12,
+      "ret1m": 0.49,
+      "ret3m": 5.56,
+      "ret6m": 2.64,
+      "ret1y": 9.94,
+      "ret2y": -0.7,
+      "ret3y": 8.21
     },
     {
       "code": "399011",
       "name": "中海医疗保健主题股票A",
       "type": "股票型",
-      "nav": 0.894,
-      "ret1w": -1.11,
-      "ret1m": -0.89,
-      "ret3m": 2.29,
-      "ret6m": -15.66,
-      "ret1y": 0.11,
-      "ret2y": -13.2,
-      "ret3y": -13.37
+      "nav": 0.9,
+      "ret1w": 0.67,
+      "ret1m": 0.45,
+      "ret3m": 3.93,
+      "ret6m": -11.15,
+      "ret1y": -2.7,
+      "ret2y": -12.54,
+      "ret3y": -13.63
     },
     {
       "code": "376510",
       "name": "摩根大盘蓝筹股票A",
       "type": "股票型",
-      "nav": 2.528,
-      "ret1w": 0.53,
-      "ret1m": 1.0,
-      "ret3m": 4.44,
-      "ret6m": 11.09,
-      "ret1y": 14.51,
-      "ret2y": 4.96,
-      "ret3y": 17.06
+      "nav": 2.5136,
+      "ret1w": -0.57,
+      "ret1m": 1.03,
+      "ret3m": 3.94,
+      "ret6m": 11.07,
+      "ret1y": 14.6,
+      "ret2y": 4.37,
+      "ret3y": 15.37
     },
     {
       "code": "360001",
       "name": "光大量化股票A",
       "type": "股票型",
-      "nav": 1.1614,
-      "ret1w": -1.34,
-      "ret1m": -2.33,
-      "ret3m": 2.87,
-      "ret6m": -13.7,
-      "ret1y": -11.0,
-      "ret2y": -2.75,
-      "ret3y": 31.72
+      "nav": 1.167,
+      "ret1w": 0.48,
+      "ret1m": -1.92,
+      "ret3m": 3.42,
+      "ret6m": -11.78,
+      "ret1y": -10.86,
+      "ret2y": -2.72,
+      "ret3y": 30.65
     },
     {
       "code": "970185",
       "name": "招商资管核心优势混合C",
       "type": "混合型",
-      "nav": 0.9308,
-      "ret1w": -2.21,
-      "ret1m": -5.12,
-      "ret3m": 2.56,
-      "ret6m": -26.23,
-      "ret1y": -35.33,
-      "ret2y": -21.6,
-      "ret3y": -0.36
+      "nav": 0.9396,
+      "ret1w": 0.95,
+      "ret1m": -4.37,
+      "ret3m": 3.17,
+      "ret6m": -23.67,
+      "ret1y": -36.28,
+      "ret2y": -21.63,
+      "ret3y": -0.05
     },
     {
       "code": "970184",
       "name": "招商资管核心优势混合A",
       "type": "混合型",
-      "nav": 0.9914,
-      "ret1w": -2.21,
-      "ret1m": -5.11,
-      "ret3m": 2.6,
-      "ret6m": -26.15,
-      "ret1y": -35.2,
-      "ret2y": -21.3,
-      "ret3y": 0.44
+      "nav": 1.0007,
+      "ret1w": 0.94,
+      "ret1m": -4.36,
+      "ret3m": 3.2,
+      "ret6m": -23.6,
+      "ret1y": -36.16,
+      "ret2y": -21.33,
+      "ret3y": 0.73
     },
     {
       "code": "970121",
       "name": "兴证资管金麒麟恒睿致远一年持有期混合C",
       "type": "混合型",
-      "nav": 1.028,
-      "ret1w": -0.06,
-      "ret1m": 0.22,
-      "ret3m": -0.24,
-      "ret6m": -4.66,
-      "ret1y": -7.4,
-      "ret2y": -4.66,
-      "ret3y": -0.57
+      "nav": 1.0249,
+      "ret1w": -0.3,
+      "ret1m": -0.03,
+      "ret3m": -0.45,
+      "ret6m": -4.46,
+      "ret1y": -7.8,
+      "ret2y": -4.89,
+      "ret3y": -1.22
     },
     {
       "code": "970119",
       "name": "兴证资管金麒麟恒睿致远一年持有期混合A",
       "type": "混合型",
-      "nav": 1.0044,
-      "ret1w": -0.06,
-      "ret1m": 0.23,
-      "ret3m": -0.19,
-      "ret6m": -4.52,
-      "ret1y": -7.13,
-      "ret2y": -4.09,
-      "ret3y": 0.63
+      "nav": 1.0014,
+      "ret1w": -0.3,
+      "ret1m": -0.02,
+      "ret3m": -0.4,
+      "ret6m": -4.32,
+      "ret1y": -7.53,
+      "ret2y": -4.32,
+      "ret3y": -0.03
     },
     {
       "code": "970069",
       "name": "兴证资管金麒麟消费升级混合C",
       "type": "混合型",
-      "nav": 0.7112,
-      "ret1w": 0.06,
-      "ret1m": -0.01,
-      "ret3m": 1.99,
-      "ret6m": 0.31,
-      "ret1y": -1.51,
-      "ret2y": -11.76,
-      "ret3y": 0.88
+      "nav": 0.7077,
+      "ret1w": -0.49,
+      "ret1m": 0.27,
+      "ret3m": 1.52,
+      "ret6m": 0.9,
+      "ret1y": -2.05,
+      "ret2y": -12.2,
+      "ret3y": -0.81
     },
     {
       "code": "970067",
       "name": "兴证资管金麒麟消费升级混合A",
       "type": "混合型",
-      "nav": 0.7304,
-      "ret1w": 0.07,
-      "ret1m": 0.01,
-      "ret3m": 2.05,
-      "ret6m": 0.44,
-      "ret1y": -1.24,
-      "ret2y": -11.32,
-      "ret3y": 1.9
+      "nav": 0.7267,
+      "ret1w": -0.51,
+      "ret1m": 0.28,
+      "ret3m": 1.55,
+      "ret6m": 1.03,
+      "ret1y": -1.81,
+      "ret2y": -11.77,
+      "ret3y": 0.18
     },
     {
       "code": "959991",
       "name": "兴证资管金麒麟领先优势一年持有期混合A",
       "type": "混合型",
-      "nav": 1.8486,
-      "ret1w": -2.51,
-      "ret1m": -6.8,
-      "ret3m": -2.54,
-      "ret6m": -36.07,
-      "ret1y": -46.34,
-      "ret2y": -10.12,
-      "ret3y": 61.48
+      "nav": 1.8614,
+      "ret1w": 0.69,
+      "ret1m": -7.03,
+      "ret3m": -2.43,
+      "ret6m": -33.85,
+      "ret1y": -47.19,
+      "ret2y": -10.98,
+      "ret3y": 60.47
     },
     {
       "code": "952099",
       "name": "国泰海通君得鑫两年持有混合C",
       "type": "混合型",
-      "nav": 2.2407,
-      "ret1w": -1.16,
-      "ret1m": -1.19,
-      "ret3m": 2.49,
-      "ret6m": -11.67,
-      "ret1y": -14.2,
-      "ret2y": 2.7,
-      "ret3y": 44.62
+      "nav": 2.2465,
+      "ret1w": 0.26,
+      "ret1m": -0.85,
+      "ret3m": 2.51,
+      "ret6m": -9.58,
+      "ret1y": -16.14,
+      "ret2y": 1.73,
+      "ret3y": 43.5
     },
     {
       "code": "952035",
       "name": "国泰海通君得诚混合",
       "type": "混合型",
-      "nav": 0.6896,
-      "ret1w": -1.15,
-      "ret1m": -0.3,
-      "ret3m": 2.48,
-      "ret6m": -5.57,
-      "ret1y": -15.18,
-      "ret2y": -16.45,
-      "ret3y": -2.0
+      "nav": 0.6932,
+      "ret1w": 0.52,
+      "ret1m": -0.35,
+      "ret3m": 2.7,
+      "ret6m": -4.06,
+      "ret1y": -15.23,
+      "ret2y": -16.8,
+      "ret3y": -2.41
     },
     {
       "code": "952004",
       "name": "国泰海通君得明混合A",
       "type": "混合型",
-      "nav": 3.7972,
-      "ret1w": -1.49,
-      "ret1m": -1.2,
-      "ret3m": 1.82,
-      "ret6m": -12.28,
-      "ret1y": -19.54,
-      "ret2y": 20.65,
-      "ret3y": 80.19
+      "nav": 3.827,
+      "ret1w": 0.78,
+      "ret1m": -0.98,
+      "ret3m": 1.92,
+      "ret6m": -9.62,
+      "ret1y": -21.73,
+      "ret2y": 19.58,
+      "ret3y": 79.6
     },
     {
       "code": "881007",
       "name": "招商资管智远成长混合C",
       "type": "混合型",
-      "nav": 0.4299,
-      "ret1w": -0.85,
-      "ret1m": -3.02,
-      "ret3m": -3.95,
-      "ret6m": -15.89,
-      "ret1y": -29.81,
-      "ret2y": -7.15,
-      "ret3y": 16.35
+      "nav": 0.4313,
+      "ret1w": 0.33,
+      "ret1m": -2.24,
+      "ret3m": -4.43,
+      "ret6m": -14.78,
+      "ret1y": -31.37,
+      "ret2y": -7.88,
+      "ret3y": 15.48
     },
     {
       "code": "880007",
       "name": "招商资管智远成长混合A",
       "type": "混合型",
-      "nav": 0.4387,
-      "ret1w": -0.84,
-      "ret1m": -3.01,
-      "ret3m": -3.92,
-      "ret6m": -15.8,
-      "ret1y": -29.66,
-      "ret2y": -6.78,
-      "ret3y": 17.3
+      "nav": 0.4401,
+      "ret1w": 0.32,
+      "ret1m": -2.24,
+      "ret3m": -4.39,
+      "ret6m": -14.69,
+      "ret1y": -31.22,
+      "ret2y": -7.5,
+      "ret3y": 16.4
     },
     {
       "code": "770001",
       "name": "德邦优化A",
       "type": "混合型",
-      "nav": 1.254,
-      "ret1w": -0.15,
-      "ret1m": -0.56,
-      "ret3m": -0.31,
-      "ret6m": -1.03,
-      "ret1y": -0.21,
-      "ret2y": -2.69,
-      "ret3y": -1.51
+      "nav": 1.2535,
+      "ret1w": -0.04,
+      "ret1m": -0.64,
+      "ret3m": -0.18,
+      "ret6m": -1.05,
+      "ret1y": -0.02,
+      "ret2y": -2.73,
+      "ret3y": -1.44
     },
     {
       "code": "762001",
       "name": "国金国鑫发起A",
       "type": "混合型",
-      "nav": 1.0738,
-      "ret1w": -0.01,
-      "ret1m": -0.33,
-      "ret3m": 1.97,
-      "ret6m": -3.73,
-      "ret1y": -2.67,
-      "ret2y": -8.89,
-      "ret3y": 3.55
+      "nav": 1.069,
+      "ret1w": -0.45,
+      "ret1m": -0.09,
+      "ret3m": 1.83,
+      "ret6m": -3.37,
+      "ret1y": -3.42,
+      "ret2y": -9.19,
+      "ret3y": 2.66
     },
     {
       "code": "750005",
       "name": "安信平稳增长混合A",
       "type": "混合型",
-      "nav": 1.1666,
-      "ret1w": -0.43,
-      "ret1m": -0.29,
-      "ret3m": 0.27,
-      "ret6m": -15.45,
-      "ret1y": -29.39,
-      "ret2y": -22.83,
-      "ret3y": -17.75
+      "nav": 1.1642,
+      "ret1w": -0.21,
+      "ret1m": -0.19,
+      "ret3m": 0.21,
+      "ret6m": -13.87,
+      "ret1y": -30.23,
+      "ret2y": -22.67,
+      "ret3y": -18.54
     },
     {
       "code": "750001",
       "name": "安信灵活配置混合A",
       "type": "混合型",
-      "nav": 2.6331,
-      "ret1w": -1.17,
-      "ret1m": -3.49,
-      "ret3m": -0.33,
-      "ret6m": -12.62,
-      "ret1y": -11.47,
-      "ret2y": -8.14,
-      "ret3y": 22.43
+      "nav": 2.6323,
+      "ret1w": -0.03,
+      "ret1m": -4.07,
+      "ret3m": -0.36,
+      "ret6m": -11.69,
+      "ret1y": -12.03,
+      "ret2y": -8.4,
+      "ret3y": 21.48
     },
     {
       "code": "740001",
       "name": "长安宏观策略混合A",
       "type": "混合型",
-      "nav": 2.053,
-      "ret1w": -2.24,
-      "ret1m": -7.02,
-      "ret3m": 1.03,
-      "ret6m": -39.92,
-      "ret1y": -56.77,
-      "ret2y": -15.55,
-      "ret3y": 64.24
+      "nav": 2.071,
+      "ret1w": 0.88,
+      "ret1m": -6.5,
+      "ret3m": 0.73,
+      "ret6m": -37.83,
+      "ret1y": -57.38,
+      "ret2y": -16.39,
+      "ret3y": 64.63
     },
     {
       "code": "730002",
       "name": "方正富邦红利精选混合A",
       "type": "混合型",
-      "nav": 1.6094,
-      "ret1w": 0.9,
-      "ret1m": 0.57,
-      "ret3m": 1.09,
-      "ret6m": 7.97,
-      "ret1y": 12.36,
-      "ret2y": 9.85,
-      "ret3y": 8.71
+      "nav": 1.6064,
+      "ret1w": -0.19,
+      "ret1m": 1.11,
+      "ret3m": 1.22,
+      "ret6m": 7.4,
+      "ret1y": 14.29,
+      "ret2y": 9.45,
+      "ret3y": 7.43
     },
     {
       "code": "730001",
       "name": "方正富邦创新动力混合A",
       "type": "混合型",
-      "nav": 0.4729,
-      "ret1w": -3.78,
-      "ret1m": -6.71,
-      "ret3m": 3.32,
-      "ret6m": -22.73,
-      "ret1y": -42.42,
-      "ret2y": -15.05,
-      "ret3y": -17.63
+      "nav": 0.4854,
+      "ret1w": 2.64,
+      "ret1m": -4.79,
+      "ret3m": 4.57,
+      "ret6m": -20.03,
+      "ret1y": -41.31,
+      "ret2y": -15.11,
+      "ret3y": -16.66
     },
     {
       "code": "720001",
       "name": "财通价值动量混合A",
       "type": "混合型",
-      "nav": 7.854,
-      "ret1w": -3.81,
-      "ret1m": -10.92,
-      "ret3m": -4.31,
-      "ret6m": -47.88,
-      "ret1y": -56.54,
-      "ret2y": -6.31,
-      "ret3y": 71.22
+      "nav": 7.88,
+      "ret1w": 0.33,
+      "ret1m": -12.03,
+      "ret3m": -4.5,
+      "ret6m": -45.7,
+      "ret1y": -57.35,
+      "ret2y": -7.04,
+      "ret3y": 70.78
     },
     {
       "code": "970205",
       "name": "兴证资管金麒麟兴享增利六个月持有期债券C",
       "type": "债券型",
-      "nav": 1.0388,
-      "ret1w": -0.11,
-      "ret1m": -0.32,
-      "ret3m": -0.45,
-      "ret6m": -2.67,
-      "ret1y": -4.21,
-      "ret2y": -1.89,
-      "ret3y": 0.55
+      "nav": 1.0379,
+      "ret1w": -0.09,
+      "ret1m": -0.4,
+      "ret3m": -0.51,
+      "ret6m": -2.54,
+      "ret1y": -4.5,
+      "ret2y": -1.99,
+      "ret3y": 0.38
     },
     {
       "code": "970204",
       "name": "兴证资管金麒麟兴享增利六个月持有期债券A",
       "type": "债券型",
-      "nav": 1.0865,
-      "ret1w": -0.11,
-      "ret1m": -0.32,
-      "ret3m": -0.43,
-      "ret6m": -2.65,
-      "ret1y": -4.13,
-      "ret2y": -1.68,
-      "ret3y": 1.15
+      "nav": 1.0856,
+      "ret1w": -0.08,
+      "ret1m": -0.4,
+      "ret3m": -0.49,
+      "ret6m": -2.51,
+      "ret1y": -4.42,
+      "ret2y": -1.79,
+      "ret3y": 0.98
     },
     {
       "code": "970182",
       "name": "招商资管招朝鑫中短债债券C",
       "type": "债券型",
       "nav": 1.0681,
-      "ret1w": 0.02,
+      "ret1w": 0.0,
       "ret1m": -0.06,
       "ret3m": 0.1,
-      "ret6m": 0.21,
+      "ret6m": 0.2,
       "ret1y": 0.61,
-      "ret2y": 1.45,
-      "ret3y": 2.31
+      "ret2y": 1.44,
+      "ret3y": 2.34
     },
     {
       "code": "970170",
       "name": "兴证资管金麒麟悦享添利30天滚动持有债券C",
       "type": "债券型",
-      "nav": 1.1023,
-      "ret1w": 0.01,
-      "ret1m": -0.05,
-      "ret3m": 0.01,
-      "ret6m": 0.22,
-      "ret1y": 0.57,
-      "ret2y": 1.42,
-      "ret3y": 3.47
+      "nav": 1.1025,
+      "ret1w": 0.02,
+      "ret1m": 0.0,
+      "ret3m": 0.05,
+      "ret6m": 0.23,
+      "ret1y": 0.59,
+      "ret2y": 1.43,
+      "ret3y": 3.48
     },
     {
       "code": "970168",
       "name": "兴证资管金麒麟悦享添利30天滚动持有债券A",
       "type": "债券型",
-      "nav": 1.1125,
-      "ret1w": 0.02,
-      "ret1m": -0.04,
-      "ret3m": 0.04,
+      "nav": 1.1126,
+      "ret1w": 0.01,
+      "ret1m": 0.0,
+      "ret3m": 0.05,
       "ret6m": 0.28,
       "ret1y": 0.69,
       "ret2y": 1.64,
-      "ret3y": 3.9
+      "ret3y": 3.91
     },
     {
       "code": "970166",
       "name": "招商资管增益添彩一个月持有期中短债债券C",
       "type": "债券型",
-      "nav": 1.0802,
-      "ret1w": 0.01,
-      "ret1m": -0.05,
-      "ret3m": 0.19,
-      "ret6m": 0.32,
-      "ret1y": 0.68,
-      "ret2y": 1.46,
-      "ret3y": 2.11
+      "nav": 1.0801,
+      "ret1w": -0.01,
+      "ret1m": -0.06,
+      "ret3m": 0.18,
+      "ret6m": 0.3,
+      "ret1y": 0.67,
+      "ret2y": 1.44,
+      "ret3y": 2.12
     },
     {
       "code": "970165",
       "name": "招商资管增益添彩一个月持有期中短债债券A",
       "type": "债券型",
       "nav": 1.0957,
-      "ret1w": 0.01,
-      "ret1m": -0.04,
-      "ret3m": 0.22,
-      "ret6m": 0.39,
+      "ret1w": 0.0,
+      "ret1m": -0.05,
+      "ret3m": 0.21,
+      "ret6m": 0.38,
       "ret1y": 0.83,
-      "ret2y": 1.77,
-      "ret3y": 2.76
+      "ret2y": 1.76,
+      "ret3y": 2.77
     },
     {
       "code": "952320",
       "name": "国泰海通君得盈债券C",
       "type": "债券型",
-      "nav": 0.992,
-      "ret1w": -0.46,
-      "ret1m": -0.97,
-      "ret3m": 0.46,
-      "ret6m": -7.32,
-      "ret1y": -10.46,
-      "ret2y": -2.81,
-      "ret3y": 1.97
+      "nav": 0.9941,
+      "ret1w": 0.21,
+      "ret1m": -0.8,
+      "ret3m": 0.66,
+      "ret6m": -6.39,
+      "ret1y": -10.68,
+      "ret2y": -2.84,
+      "ret3y": 1.93
     },
     {
       "code": "952024",
       "name": "国泰海通君得盛债券A",
       "type": "债券型",
-      "nav": 1.1405,
-      "ret1w": -0.62,
-      "ret1m": -1.02,
-      "ret3m": 1.06,
-      "ret6m": -7.42,
-      "ret1y": -10.55,
-      "ret2y": -5.48,
-      "ret3y": -3.64
+      "nav": 1.1434,
+      "ret1w": 0.25,
+      "ret1m": -0.9,
+      "ret3m": 1.29,
+      "ret6m": -6.55,
+      "ret1y": -10.58,
+      "ret2y": -5.34,
+      "ret3y": -3.44
     },
     {
       "code": "952020",
       "name": "国泰海通君得盈债券A",
       "type": "债券型",
-      "nav": 0.9995,
-      "ret1w": -0.47,
-      "ret1m": -0.95,
-      "ret3m": 0.49,
-      "ret6m": -7.22,
-      "ret1y": -10.29,
-      "ret2y": -2.42,
-      "ret3y": 2.79
+      "nav": 1.0016,
+      "ret1w": 0.21,
+      "ret1m": -0.79,
+      "ret3m": 0.69,
+      "ret6m": -6.3,
+      "ret1y": -10.51,
+      "ret2y": -2.46,
+      "ret3y": 2.75
     },
     {
       "code": "952001",
       "name": "国泰海通君得利短债A",
       "type": "债券型",
-      "nav": 1.0443,
-      "ret1w": 0.03,
-      "ret1m": -0.05,
+      "nav": 1.0442,
+      "ret1w": -0.01,
+      "ret1m": -0.04,
       "ret3m": -0.02,
-      "ret6m": 0.09,
-      "ret1y": 0.51,
-      "ret2y": 1.46,
-      "ret3y": 3.06
+      "ret6m": 0.06,
+      "ret1y": 0.49,
+      "ret2y": 1.45,
+      "ret3y": 3.05
     },
     {
       "code": "890011",
       "name": "长江聚利债券型A",
       "type": "债券型",
-      "nav": 1.0863,
-      "ret1w": -0.32,
-      "ret1m": -0.89,
-      "ret3m": 0.41,
-      "ret6m": -7.78,
-      "ret1y": -9.63,
-      "ret2y": -8.58,
-      "ret3y": -2.07
+      "nav": 1.0905,
+      "ret1w": 0.39,
+      "ret1m": -0.48,
+      "ret3m": 0.68,
+      "ret6m": -6.96,
+      "ret1y": -9.43,
+      "ret2y": -8.42,
+      "ret3y": -1.99
     },
     {
       "code": "890005",
       "name": "长江尊利债券A",
       "type": "债券型",
-      "nav": 1.2008,
-      "ret1w": -0.03,
-      "ret1m": -0.09,
-      "ret3m": 0.11,
-      "ret6m": -0.52,
-      "ret1y": -2.04,
-      "ret2y": 0.27,
-      "ret3y": 8.9
+      "nav": 1.1989,
+      "ret1w": -0.16,
+      "ret1m": -0.15,
+      "ret3m": -0.01,
+      "ret6m": -0.42,
+      "ret1y": -2.31,
+      "ret2y": -0.09,
+      "ret3y": 8.39
     },
     {
       "code": "881013",
       "name": "招商资管智远增利债券C",
       "type": "债券型",
-      "nav": 1.1153,
-      "ret1w": -0.21,
+      "nav": 1.1165,
+      "ret1w": 0.11,
       "ret1m": -0.48,
-      "ret3m": 0.28,
-      "ret6m": -2.14,
-      "ret1y": -4.36,
-      "ret2y": -0.14,
-      "ret3y": 5.72
+      "ret3m": 0.42,
+      "ret6m": -1.76,
+      "ret1y": -4.54,
+      "ret2y": -0.17,
+      "ret3y": 5.75
     },
     {
       "code": "881012",
       "name": "招商资管智远增利债券A",
       "type": "债券型",
-      "nav": 1.1867,
-      "ret1w": -0.21,
+      "nav": 1.188,
+      "ret1w": 0.11,
       "ret1m": -0.48,
-      "ret3m": 0.31,
-      "ret6m": -2.04,
-      "ret1y": -4.17,
-      "ret2y": 0.25,
-      "ret3y": 6.6
+      "ret3m": 0.46,
+      "ret6m": -1.66,
+      "ret1y": -4.34,
+      "ret2y": 0.24,
+      "ret3y": 6.63
     },
     {
-      "code": "539002",
-      "name": "建信新兴市场混合(QDII)A",
+      "code": "026260",
+      "name": "银华医疗创新混合(QDII)C",
       "type": "QDII",
-      "nav": 1.753,
-      "ret1w": -4.68,
-      "ret1m": 6.63,
-      "ret3m": 13.83,
-      "ret6m": -30.93,
-      "ret1y": -40.46,
-      "ret2y": 24.06,
-      "ret3y": 73.39
+      "nav": 0.9157,
+      "ret1w": -0.03,
+      "ret1m": -1.5,
+      "ret3m": 3.56,
+      "ret6m": -13.31,
+      "ret1y": 0.7,
+      "ret2y": null,
+      "ret3y": null
     },
     {
-      "code": "519696",
-      "name": "交银环球精选混合(QDII)A",
+      "code": "026259",
+      "name": "银华医疗创新混合(QDII)A",
       "type": "QDII",
-      "nav": 2.8468,
-      "ret1w": -0.4,
-      "ret1m": 5.09,
-      "ret3m": 5.25,
-      "ret6m": -6.09,
-      "ret1y": -2.44,
-      "ret2y": 1.48,
-      "ret3y": 22.67
+      "nav": 0.9182,
+      "ret1w": -0.03,
+      "ret1m": -1.48,
+      "ret3m": 3.6,
+      "ret6m": -13.22,
+      "ret1y": 0.92,
+      "ret2y": null,
+      "ret3y": null
     },
     {
-      "code": "501312",
-      "name": "华宝海外科技股票(QDII-LOF)A",
+      "code": "008764",
+      "name": "天弘越南市场股票发起(QDII)C",
       "type": "QDII",
-      "nav": 2.1399,
-      "ret1w": -2.59,
-      "ret1m": 7.6,
-      "ret3m": 14.55,
-      "ret6m": -15.28,
-      "ret1y": -10.7,
-      "ret2y": 3.9,
-      "ret3y": 29.71
+      "nav": 1.3689,
+      "ret1w": -0.58,
+      "ret1m": -3.41,
+      "ret3m": -6.22,
+      "ret6m": -13.1,
+      "ret1y": -14.8,
+      "ret2y": -19.79,
+      "ret3y": -6.64
     },
     {
-      "code": "501226",
-      "name": "长城全球新能源车股票发起式(QDII)A",
+      "code": "008763",
+      "name": "天弘越南市场股票发起(QDII)A",
       "type": "QDII",
-      "nav": 2.1205,
-      "ret1w": -1.58,
-      "ret1m": 5.12,
-      "ret3m": 3.74,
-      "ret6m": -23.32,
-      "ret1y": -31.79,
-      "ret2y": 9.17,
-      "ret3y": 40.79
-    },
-    {
-      "code": "486002",
-      "name": "工银全球精选股票(QDII)",
-      "type": "QDII",
-      "nav": 4.215,
-      "ret1w": -0.26,
-      "ret1m": 4.18,
-      "ret3m": 4.2,
-      "ret6m": -8.13,
-      "ret1y": -10.01,
-      "ret2y": -5.2,
-      "ret3y": 6.2
-    },
-    {
-      "code": "457001",
-      "name": "国富亚洲机会股票(QDII)A",
-      "type": "QDII",
-      "nav": 2.1122,
-      "ret1w": -3.75,
-      "ret1m": 3.76,
-      "ret3m": 8.13,
-      "ret6m": -29.08,
-      "ret1y": -37.88,
-      "ret2y": 19.79,
-      "ret3y": 80.1
-    },
-    {
-      "code": "378546",
-      "name": "摩根全球天然资源混合(QDII)A",
-      "type": "QDII",
-      "nav": 1.3992,
-      "ret1w": 0.5,
-      "ret1m": 4.93,
-      "ret3m": 4.68,
-      "ret6m": -12.07,
-      "ret1y": -3.02,
-      "ret2y": 5.28,
-      "ret3y": 47.38
-    },
-    {
-      "code": "378006",
-      "name": "摩根全球新兴市场混合(QDII)A",
-      "type": "QDII",
-      "nav": 1.4733,
-      "ret1w": -1.14,
-      "ret1m": 3.51,
-      "ret3m": 2.78,
-      "ret6m": -16.9,
-      "ret1y": -17.5,
-      "ret2y": 3.09,
-      "ret3y": 33.45
-    },
-    {
-      "code": "377016",
-      "name": "摩根亚太优势混合(QDII)A",
-      "type": "QDII",
-      "nav": 1.1127,
-      "ret1w": -1.2,
-      "ret1m": 2.75,
-      "ret3m": 2.68,
-      "ret6m": -16.07,
-      "ret1y": -19.67,
-      "ret2y": -4.31,
-      "ret3y": 16.51
-    },
-    {
-      "code": "320017",
-      "name": "诺安全球收益不动产(QDII)A",
-      "type": "QDII",
-      "nav": 1.304,
-      "ret1w": 0.62,
-      "ret1m": 2.19,
-      "ret3m": 4.32,
-      "ret6m": 3.82,
-      "ret1y": -0.69,
-      "ret2y": 8.04,
-      "ret3y": -1.58
-    },
-    {
-      "code": "270023",
-      "name": "广发全球精选股票(QDII)人民币A",
-      "type": "QDII",
-      "nav": 5.1521,
-      "ret1w": -1.82,
-      "ret1m": 4.72,
-      "ret3m": 6.79,
-      "ret6m": -21.34,
-      "ret1y": -32.77,
-      "ret2y": 9.5,
-      "ret3y": 29.79
-    },
-    {
-      "code": "241001",
-      "name": "华宝海外中国成长混合",
-      "type": "QDII",
-      "nav": 1.29,
-      "ret1w": -0.31,
-      "ret1m": 3.53,
-      "ret3m": 4.28,
-      "ret6m": -14.0,
-      "ret1y": -32.57,
-      "ret2y": -11.22,
-      "ret3y": 21.13
-    },
-    {
-      "code": "206011",
-      "name": "鹏华美国房地产(QDII)",
-      "type": "QDII",
-      "nav": 0.89,
-      "ret1w": 0.34,
-      "ret1m": 1.25,
-      "ret3m": 1.71,
-      "ret6m": -0.56,
-      "ret1y": -5.02,
-      "ret2y": 1.02,
-      "ret3y": -10.19
-    },
-    {
-      "code": "206006",
-      "name": "鹏华全球中短债债券A类人民币(QDII)",
-      "type": "QDII",
-      "nav": 0.5366,
-      "ret1w": -0.04,
-      "ret1m": -0.43,
-      "ret3m": -0.56,
-      "ret6m": -2.17,
-      "ret1y": -3.18,
-      "ret2y": -5.29,
-      "ret3y": 0.52
-    },
-    {
-      "code": "202801",
-      "name": "南方全球精选配置股票(QDII-FOF)A(人民币)",
-      "type": "QDII",
-      "nav": 0.9195,
-      "ret1w": 0.05,
-      "ret1m": 1.58,
-      "ret3m": 1.77,
-      "ret6m": -9.49,
-      "ret1y": -11.56,
-      "ret2y": -7.35,
-      "ret3y": 4.94
+      "nav": 1.3943,
+      "ret1w": -0.58,
+      "ret1m": -3.41,
+      "ret3m": -6.2,
+      "ret6m": -13.04,
+      "ret1y": -14.7,
+      "ret2y": -19.59,
+      "ret3y": -6.15
     },
     {
       "code": "952303",
       "name": "国泰海通中债1-3年政金债C",
       "type": "指数型",
-      "nav": 1.0169,
-      "ret1w": 0.04,
-      "ret1m": 0.03,
-      "ret3m": 0.35,
-      "ret6m": 0.74,
-      "ret1y": 1.3,
+      "nav": 1.017,
+      "ret1w": 0.01,
+      "ret1m": 0.01,
+      "ret3m": 0.38,
+      "ret6m": 0.7,
+      "ret1y": 1.29,
       "ret2y": 2.7,
-      "ret3y": 3.13
+      "ret3y": 3.19
     },
     {
       "code": "952003",
       "name": "国泰海通中债1-3年政金债A",
       "type": "指数型",
-      "nav": 1.0045,
-      "ret1w": 0.03,
-      "ret1m": 0.03,
-      "ret3m": 0.34,
-      "ret6m": 0.77,
-      "ret1y": 1.3,
-      "ret2y": 2.76,
-      "ret3y": 3.28
+      "nav": 1.0047,
+      "ret1w": 0.02,
+      "ret1m": 0.02,
+      "ret3m": 0.39,
+      "ret6m": 0.73,
+      "ret1y": 1.31,
+      "ret2y": 2.77,
+      "ret3y": 3.35
     },
     {
       "code": "740101",
       "name": "长安沪深300非周期A",
       "type": "指数型",
-      "nav": 1.169,
-      "ret1w": -1.27,
-      "ret1m": -2.66,
-      "ret3m": -0.85,
-      "ret6m": -16.56,
-      "ret1y": -25.59,
-      "ret2y": -17.5,
-      "ret3y": -4.02
+      "nav": 1.171,
+      "ret1w": 0.17,
+      "ret1m": -2.42,
+      "ret3m": -1.01,
+      "ret6m": -14.84,
+      "ret1y": -26.21,
+      "ret2y": -17.65,
+      "ret3y": -5.03
     },
     {
       "code": "700002",
       "name": "平安深证300指数增强",
       "type": "指数型",
-      "nav": 2.145,
-      "ret1w": -1.7,
-      "ret1m": -3.42,
-      "ret3m": -0.33,
-      "ret6m": -23.42,
-      "ret1y": -31.77,
-      "ret2y": -20.7,
-      "ret3y": 1.71
+      "nav": 2.147,
+      "ret1w": 0.09,
+      "ret1m": -3.51,
+      "ret3m": 0.0,
+      "ret6m": -21.59,
+      "ret1y": -32.59,
+      "ret2y": -21.15,
+      "ret3y": 0.51
     },
     {
       "code": "690008",
       "name": "民生中证内地资源主题指数A",
       "type": "指数型",
-      "nav": 1.3839,
-      "ret1w": -0.32,
-      "ret1m": -0.05,
-      "ret3m": 2.62,
-      "ret6m": -15.05,
-      "ret1y": -18.19,
-      "ret2y": -12.63,
-      "ret3y": 33.07
+      "nav": 1.3749,
+      "ret1w": -0.65,
+      "ret1m": -1.28,
+      "ret3m": 4.26,
+      "ret6m": -13.53,
+      "ret1y": -19.29,
+      "ret2y": -13.52,
+      "ret3y": 31.19
     },
     {
       "code": "673101",
       "name": "西部利得沪深300指数C",
       "type": "指数型",
-      "nav": 1.7958,
-      "ret1w": -0.69,
-      "ret1m": -1.42,
-      "ret3m": -0.17,
-      "ret6m": -15.48,
-      "ret1y": -20.5,
-      "ret2y": -9.57,
-      "ret3y": 5.44
+      "nav": 1.7973,
+      "ret1w": 0.08,
+      "ret1m": -1.52,
+      "ret3m": -0.19,
+      "ret6m": -14.13,
+      "ret1y": -21.25,
+      "ret2y": -9.74,
+      "ret3y": 4.26
     },
     {
       "code": "673100",
       "name": "西部利得沪深300指数A",
       "type": "指数型",
-      "nav": 1.8495,
-      "ret1w": -0.69,
-      "ret1m": -1.41,
-      "ret3m": -0.13,
-      "ret6m": -15.39,
-      "ret1y": -20.35,
-      "ret2y": -9.2,
-      "ret3y": 6.29
+      "nav": 1.851,
+      "ret1w": 0.08,
+      "ret1m": -1.52,
+      "ret3m": -0.16,
+      "ret6m": -14.05,
+      "ret1y": -21.09,
+      "ret2y": -9.38,
+      "ret3y": 5.1
     },
     {
       "code": "660011",
       "name": "农银中证500指数A",
       "type": "指数型",
-      "nav": 1.6643,
-      "ret1w": -1.59,
-      "ret1m": -2.7,
-      "ret3m": 3.94,
-      "ret6m": -17.25,
-      "ret1y": -25.33,
-      "ret2y": -10.9,
-      "ret3y": 10.84
+      "nav": 1.673,
+      "ret1w": 0.52,
+      "ret1m": -1.82,
+      "ret3m": 4.81,
+      "ret6m": -15.08,
+      "ret1y": -26.2,
+      "ret2y": -11.55,
+      "ret3y": 10.04
     },
     {
       "code": "660008",
       "name": "农银沪深300指数A",
       "type": "指数型",
       "nav": 1.5513,
-      "ret1w": -0.65,
-      "ret1m": -1.5,
-      "ret3m": -0.67,
-      "ret6m": -12.19,
-      "ret1y": -18.41,
-      "ret2y": -13.04,
-      "ret3y": 2.67
+      "ret1w": 0.0,
+      "ret1m": -1.44,
+      "ret3m": -0.8,
+      "ret6m": -10.75,
+      "ret1y": -18.79,
+      "ret2y": -13.25,
+      "ret3y": 1.45
     },
     {
       "code": "590007",
       "name": "中邮中证500指数增强A",
       "type": "指数型",
-      "nav": 1.4187,
-      "ret1w": -1.42,
-      "ret1m": -2.54,
-      "ret3m": 3.17,
-      "ret6m": -9.79,
-      "ret1y": -13.05,
-      "ret2y": -5.05,
-      "ret3y": 18.65
+      "nav": 1.4251,
+      "ret1w": 0.45,
+      "ret1m": -1.64,
+      "ret3m": 4.36,
+      "ret6m": -8.01,
+      "ret1y": -12.99,
+      "ret2y": -5.69,
+      "ret3y": 17.83
     },
     {
       "code": "585001",
       "name": "东吴中证新兴指数",
       "type": "指数型",
-      "nav": 1.4029,
-      "ret1w": -1.88,
-      "ret1m": -4.88,
-      "ret3m": -2.55,
-      "ret6m": -28.15,
-      "ret1y": -39.41,
-      "ret2y": -22.23,
-      "ret3y": 2.35
+      "nav": 1.4069,
+      "ret1w": 0.29,
+      "ret1m": -4.68,
+      "ret3m": -2.58,
+      "ret6m": -26.15,
+      "ret1y": -40.54,
+      "ret2y": -22.54,
+      "ret3y": 1.26
     },
     {
       "code": "540012",
       "name": "汇丰晋信恒生龙头指数A",
       "type": "指数型",
-      "nav": 1.9845,
-      "ret1w": -0.03,
-      "ret1m": -0.01,
-      "ret3m": -0.4,
-      "ret6m": -5.53,
-      "ret1y": -3.31,
-      "ret2y": -10.16,
-      "ret3y": 4.54
-    },
-    {
-      "code": "539003",
-      "name": "建信富时100指数(QDII)A人民币",
-      "type": "指数型",
-      "nav": 1.4409,
-      "ret1w": 0.33,
-      "ret1m": 1.18,
-      "ret3m": 1.93,
-      "ret6m": -3.31,
-      "ret1y": -0.39,
-      "ret2y": 1.49,
-      "ret3y": 28.81
-    },
-    {
-      "code": "539001",
-      "name": "建信纳斯达克100指数(QDII)A人民币",
-      "type": "指数型",
-      "nav": 3.2153,
-      "ret1w": -1.13,
-      "ret1m": 6.81,
-      "ret3m": 9.28,
-      "ret6m": -9.83,
-      "ret1y": -9.58,
-      "ret2y": 2.52,
-      "ret3y": 17.52
+      "nav": 1.9796,
+      "ret1w": -0.25,
+      "ret1m": -0.14,
+      "ret3m": -0.87,
+      "ret6m": -4.53,
+      "ret1y": -3.63,
+      "ret2y": -10.4,
+      "ret3y": 3.08
     },
     {
       "code": "530018",
       "name": "建信深证100指数增强",
       "type": "指数型",
-      "nav": 2.0958,
-      "ret1w": -1.36,
-      "ret1m": -3.41,
-      "ret3m": -1.95,
-      "ret6m": -22.94,
-      "ret1y": -32.78,
-      "ret2y": -21.51,
-      "ret3y": 0.04
+      "nav": 2.0965,
+      "ret1w": 0.03,
+      "ret1m": -3.6,
+      "ret3m": -1.8,
+      "ret6m": -21.23,
+      "ret1y": -33.27,
+      "ret2y": -21.76,
+      "ret3y": -1.3
+    },
+    {
+      "code": "530015",
+      "name": "建信深证基本面60ETF联接A",
+      "type": "指数型",
+      "nav": 2.4328,
+      "ret1w": -0.36,
+      "ret1m": 0.05,
+      "ret3m": -0.21,
+      "ret6m": -4.07,
+      "ret1y": -5.82,
+      "ret2y": -7.73,
+      "ret3y": -2.96
+    },
+    {
+      "code": "530010",
+      "name": "建信上证社会责任ETF联接",
+      "type": "指数型",
+      "nav": 2.6102,
+      "ret1w": -0.08,
+      "ret1m": 0.52,
+      "ret3m": 1.2,
+      "ret6m": -0.99,
+      "ret1y": 2.08,
+      "ret2y": -8.97,
+      "ret3y": -2.22
     },
     {
       "code": "970195",
       "name": "兴证资管金麒麟3个月(FOF)C",
       "type": "XZZGJQL3GYFOFC",
-      "nav": 0.9522,
-      "ret1w": 0.82,
-      "ret1m": 0.55,
-      "ret3m": 5.79,
-      "ret6m": -20.49,
-      "ret1y": -30.61,
-      "ret2y": -13.77,
-      "ret3y": 7.85
+      "nav": 0.9423,
+      "ret1w": -1.04,
+      "ret1m": -0.4,
+      "ret3m": 4.69,
+      "ret6m": -21.14,
+      "ret1y": -32.5,
+      "ret2y": -15.65,
+      "ret3y": 6.73
     },
     {
       "code": "970194",
       "name": "兴证资管金麒麟3个月(FOF)A",
       "type": "XZZGJQL3GYFOFA",
-      "nav": 0.9559,
-      "ret1w": 0.81,
-      "ret1m": 0.56,
-      "ret3m": 5.81,
-      "ret6m": -20.34,
-      "ret1y": -30.37,
-      "ret2y": -13.68,
-      "ret3y": 7.56
+      "nav": 0.946,
+      "ret1w": -1.04,
+      "ret1m": -0.4,
+      "ret3m": 4.72,
+      "ret6m": -20.98,
+      "ret1y": -32.28,
+      "ret2y": -15.55,
+      "ret3y": 6.45
     },
     {
       "code": "952313",
       "name": "国泰海通君得益三个月持有混合(FOF)C",
       "type": "GTHTJDYSGYCYHHFOFC",
-      "nav": 1.2059,
-      "ret1w": -0.54,
-      "ret1m": -0.18,
-      "ret3m": 3.13,
-      "ret6m": -14.55,
-      "ret1y": -26.23,
-      "ret2y": -12.65,
+      "nav": 1.1987,
+      "ret1w": -0.6,
+      "ret1m": -0.76,
+      "ret3m": 1.86,
+      "ret6m": -14.9,
+      "ret1y": -24.88,
+      "ret2y": -13.29,
       "ret3y": 5.73
     },
     {
       "code": "952013",
       "name": "国泰海通君得益三个月持有混合(FOF)A",
       "type": "GTHTJDYSGYCYHHFOFA",
-      "nav": 1.235,
-      "ret1w": -0.53,
-      "ret1m": -0.17,
-      "ret3m": 3.17,
-      "ret6m": -14.46,
-      "ret1y": -26.08,
-      "ret2y": -12.3,
-      "ret3y": 6.58
+      "nav": 1.2277,
+      "ret1w": -0.59,
+      "ret1m": -0.75,
+      "ret3m": 1.9,
+      "ret6m": -14.81,
+      "ret1y": -24.73,
+      "ret2y": -12.94,
+      "ret3y": 6.6
     },
     {
       "code": "890008",
       "name": "长江智选3个月持有混合(FOF)A",
       "type": "CJZX3GYCYHHFOFA",
-      "nav": 1.6614,
-      "ret1w": -3.73,
-      "ret1m": -4.61,
-      "ret3m": 6.74,
-      "ret6m": -18.21,
-      "ret1y": -36.2,
-      "ret2y": -13.15,
-      "ret3y": 15.2
+      "nav": 1.6093,
+      "ret1w": -3.14,
+      "ret1m": -7.69,
+      "ret3m": 3.96,
+      "ret6m": -20.7,
+      "ret1y": -36.31,
+      "ret2y": -15.96,
+      "ret3y": 12.4
     },
     {
       "code": "881011",
       "name": "招商资管睿丰三个月持有期债券C",
       "type": "ZSZGRFSGYCYQZQC",
-      "nav": 1.1509,
-      "ret1w": -0.02,
-      "ret1m": -0.18,
-      "ret3m": -0.1,
-      "ret6m": -1.13,
-      "ret1y": -1.53,
-      "ret2y": 0.17,
-      "ret3y": 3.36
+      "nav": 1.1511,
+      "ret1w": 0.02,
+      "ret1m": -0.16,
+      "ret3m": 0.01,
+      "ret6m": -0.96,
+      "ret1y": -1.57,
+      "ret2y": 0.06,
+      "ret3y": 3.32
     },
     {
       "code": "881010",
       "name": "招商资管睿丰三个月持有期债券A",
       "type": "ZSZGRFSGYCYQZQA",
-      "nav": 1.1716,
-      "ret1w": -0.02,
-      "ret1m": -0.18,
-      "ret3m": -0.07,
-      "ret6m": -1.06,
-      "ret1y": -1.39,
-      "ret2y": 0.47,
-      "ret3y": 3.99
+      "nav": 1.1719,
+      "ret1w": 0.03,
+      "ret1m": -0.14,
+      "ret3m": 0.04,
+      "ret6m": -0.89,
+      "ret1y": -1.42,
+      "ret2y": 0.37,
+      "ret3y": 3.96
     },
     {
       "code": "880002",
       "name": "招商资管招朝鑫中短债债券A",
       "type": "ZSZGZCXZDZZQA",
-      "nav": 1.0891,
+      "nav": 1.0892,
       "ret1w": 0.01,
-      "ret1m": -0.06,
-      "ret3m": 0.12,
-      "ret6m": 0.29,
-      "ret1y": 0.76,
+      "ret1m": -0.05,
+      "ret3m": 0.13,
+      "ret6m": 0.28,
+      "ret1y": 0.77,
       "ret2y": 1.76,
-      "ret3y": 2.9
+      "ret3y": 2.91
     },
     {
       "code": "750003",
       "name": "安信目标收益债券C",
       "type": "AXMBSYZQC",
-      "nav": 1.4109,
-      "ret1w": 0.04,
-      "ret1m": -0.06,
-      "ret3m": 0.05,
+      "nav": 1.4111,
+      "ret1w": 0.01,
+      "ret1m": -0.04,
+      "ret3m": 0.09,
       "ret6m": 0.09,
-      "ret1y": 0.21,
-      "ret2y": 0.49,
-      "ret3y": 2.87
+      "ret1y": 0.22,
+      "ret2y": 0.5,
+      "ret3y": 2.74
     },
     {
       "code": "750002",
       "name": "安信目标收益债券A",
       "type": "AXMBSYZQA",
-      "nav": 1.465,
-      "ret1w": 0.05,
-      "ret1m": -0.05,
-      "ret3m": 0.08,
-      "ret6m": 0.19,
-      "ret1y": 0.4,
+      "nav": 1.4651,
+      "ret1w": 0.01,
+      "ret1m": -0.03,
+      "ret3m": 0.11,
+      "ret6m": 0.18,
+      "ret1y": 0.42,
       "ret2y": 0.9,
-      "ret3y": 3.69
+      "ret3y": 3.56
     },
     {
       "code": "720003",
       "name": "财通收益增强债券A",
       "type": "CTSYZQZQA",
-      "nav": 1.7566,
-      "ret1w": -1.33,
-      "ret1m": -3.65,
-      "ret3m": -1.52,
-      "ret6m": -17.54,
-      "ret1y": -19.9,
-      "ret2y": -0.18,
-      "ret3y": 22.96
+      "nav": 1.7573,
+      "ret1w": 0.04,
+      "ret1m": -3.8,
+      "ret3m": -1.36,
+      "ret6m": -16.3,
+      "ret1y": -20.98,
+      "ret2y": -0.69,
+      "ret3y": 22.19
     },
     {
       "code": "720002",
       "name": "财通可转债债券A",
       "type": "CTKZZZQA",
-      "nav": 0.9283,
-      "ret1w": -1.48,
-      "ret1m": -3.82,
-      "ret3m": -0.6,
-      "ret6m": -24.07,
-      "ret1y": -26.94,
-      "ret2y": -18.9,
-      "ret3y": -3.07
+      "nav": 0.9275,
+      "ret1w": -0.09,
+      "ret1m": -4.0,
+      "ret3m": -0.78,
+      "ret6m": -22.6,
+      "ret1y": -27.47,
+      "ret2y": -19.27,
+      "ret3y": -3.91
     }
   ],
   "fundHistories": {
     "671030": [
-      {
-        "date": "2026-11-26",
-        "nav": 3.2983
-      },
       {
         "date": "2026-11-27",
         "nav": 3.7025
@@ -2073,13 +1926,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 3.9676
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 4.1401
       }
     ],
     "580008": [
-      {
-        "date": "2026-11-26",
-        "nav": 2.5757
-      },
       {
         "date": "2026-11-27",
         "nav": 2.8603
@@ -2155,13 +2008,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 2.5073
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 2.1146
       }
     ],
     "540010": [
-      {
-        "date": "2026-11-26",
-        "nav": 2.9532
-      },
       {
         "date": "2026-11-27",
         "nav": 3.4732
@@ -2237,13 +2090,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 3.0279
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 3.0397
       }
     ],
     "540009": [
-      {
-        "date": "2026-11-26",
-        "nav": 0.7611
-      },
       {
         "date": "2026-11-27",
         "nav": 0.7606
@@ -2319,13 +2172,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 0.8052
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 0.7996
       }
     ],
     "540008": [
-      {
-        "date": "2026-11-26",
-        "nav": 1.7269
-      },
       {
         "date": "2026-11-27",
         "nav": 1.8135
@@ -2401,13 +2254,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 1.7739
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 1.7626
       }
     ],
     "540007": [
-      {
-        "date": "2026-11-26",
-        "nav": 2.3397
-      },
       {
         "date": "2026-11-27",
         "nav": 2.4216
@@ -2483,13 +2336,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 2.4278
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 2.4211
       }
     ],
     "540006": [
-      {
-        "date": "2026-11-26",
-        "nav": 5.1066
-      },
       {
         "date": "2026-11-27",
         "nav": 5.3181
@@ -2565,13 +2418,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 5.2677
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 5.277
       }
     ],
     "519975": [
-      {
-        "date": "2026-11-26",
-        "nav": 1.46
-      },
       {
         "date": "2026-11-27",
         "nav": 1.577
@@ -2647,13 +2500,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 1.642
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 1.663
       }
     ],
     "519965": [
-      {
-        "date": "2026-11-26",
-        "nav": 1.0339
-      },
       {
         "date": "2026-11-27",
         "nav": 1.1075
@@ -2729,13 +2582,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 1.0816
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 1.0863
       }
     ],
     "519935": [
-      {
-        "date": "2026-11-26",
-        "nav": 2.354
-      },
       {
         "date": "2026-11-27",
         "nav": 2.5
@@ -2811,13 +2664,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 2.421
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 2.451
       }
     ],
     "519714": [
-      {
-        "date": "2026-11-26",
-        "nav": 1.14
-      },
       {
         "date": "2026-11-27",
         "nav": 1.156
@@ -2893,13 +2746,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 1.232
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 1.223
       }
     ],
     "519673": [
-      {
-        "date": "2026-11-26",
-        "nav": 1.917
-      },
       {
         "date": "2026-11-27",
         "nav": 2.052
@@ -2975,13 +2828,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 2.13
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 2.152
       }
     ],
     "519606": [
-      {
-        "date": "2026-11-26",
-        "nav": 1.095
-      },
       {
         "date": "2026-11-27",
         "nav": 1.2781
@@ -3057,13 +2910,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 1.2187
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 1.2246
       }
     ],
     "519193": [
-      {
-        "date": "2026-11-26",
-        "nav": 1.8551
-      },
       {
         "date": "2026-11-27",
         "nav": 1.8694
@@ -3139,13 +2992,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 1.9322
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 1.9213
       }
     ],
     "501219": [
-      {
-        "date": "2026-11-26",
-        "nav": 1.2851
-      },
       {
         "date": "2026-11-27",
         "nav": 1.3695
@@ -3221,13 +3074,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 1.3813
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 1.3853
       }
     ],
     "501201": [
-      {
-        "date": "2026-11-26",
-        "nav": 1.2114
-      },
       {
         "date": "2026-11-27",
         "nav": 1.397
@@ -3303,13 +3156,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 1.2978
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 1.3199
       }
     ],
     "450009": [
-      {
-        "date": "2026-11-26",
-        "nav": 2.4948
-      },
       {
         "date": "2026-11-27",
         "nav": 2.5582
@@ -3385,13 +3238,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 2.6577
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 2.6545
       }
     ],
     "399011": [
-      {
-        "date": "2026-11-26",
-        "nav": 0.854
-      },
       {
         "date": "2026-11-27",
         "nav": 0.909
@@ -3467,13 +3320,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 0.894
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 0.9
       }
     ],
     "376510": [
-      {
-        "date": "2026-11-26",
-        "nav": 2.4206
-      },
       {
         "date": "2026-11-27",
         "nav": 2.4138
@@ -3549,13 +3402,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 2.528
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 2.5136
       }
     ],
     "360001": [
-      {
-        "date": "2026-11-26",
-        "nav": 1.0974
-      },
       {
         "date": "2026-11-27",
         "nav": 1.1628
@@ -3631,13 +3484,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 1.1614
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 1.167
       }
     ],
     "970185": [
-      {
-        "date": "2026-11-26",
-        "nav": 0.8757
-      },
       {
         "date": "2026-11-27",
         "nav": 0.9516
@@ -3713,13 +3566,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 0.9308
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 0.9396
       }
     ],
     "970184": [
-      {
-        "date": "2026-11-26",
-        "nav": 0.9324
-      },
       {
         "date": "2026-11-27",
         "nav": 1.0132
@@ -3795,13 +3648,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 0.9914
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 1.0007
       }
     ],
     "970121": [
-      {
-        "date": "2026-11-26",
-        "nav": 1.0205
-      },
       {
         "date": "2026-11-27",
         "nav": 1.0271
@@ -3877,13 +3730,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 1.028
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 1.0249
       }
     ],
     "970119": [
-      {
-        "date": "2026-11-26",
-        "nav": 0.9966
-      },
       {
         "date": "2026-11-27",
         "nav": 1.0031
@@ -3959,13 +3812,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 1.0044
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 1.0014
       }
     ],
     "970069": [
-      {
-        "date": "2026-11-26",
-        "nav": 0.686
-      },
       {
         "date": "2026-11-27",
         "nav": 0.6884
@@ -4041,13 +3894,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 0.7112
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 0.7077
       }
     ],
     "970067": [
-      {
-        "date": "2026-11-26",
-        "nav": 0.7042
-      },
       {
         "date": "2026-11-27",
         "nav": 0.7067
@@ -4123,13 +3976,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 0.7304
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 0.7267
       }
     ],
     "959991": [
-      {
-        "date": "2026-11-26",
-        "nav": 1.8927
-      },
       {
         "date": "2026-11-27",
         "nav": 2.0401
@@ -4205,13 +4058,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 1.8486
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 1.8614
       }
     ],
     "952099": [
-      {
-        "date": "2026-11-26",
-        "nav": 2.116
-      },
       {
         "date": "2026-11-27",
         "nav": 2.2449
@@ -4287,13 +4140,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 2.2407
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 2.2465
       }
     ],
     "952035": [
-      {
-        "date": "2026-11-26",
-        "nav": 0.6362
-      },
       {
         "date": "2026-11-27",
         "nav": 0.6844
@@ -4369,13 +4222,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 0.6896
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 0.6932
       }
     ],
     "952004": [
-      {
-        "date": "2026-11-26",
-        "nav": 3.5989
-      },
       {
         "date": "2026-11-27",
         "nav": 3.8547
@@ -4451,13 +4304,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 3.7972
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 3.827
       }
     ],
     "881007": [
-      {
-        "date": "2026-11-26",
-        "nav": 0.4401
-      },
       {
         "date": "2026-11-27",
         "nav": 0.4557
@@ -4533,13 +4386,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 0.4299
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 0.4313
       }
     ],
     "880007": [
-      {
-        "date": "2026-11-26",
-        "nav": 0.4489
-      },
       {
         "date": "2026-11-27",
         "nav": 0.4648
@@ -4615,13 +4468,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 0.4387
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 0.4401
       }
     ],
     "770001": [
-      {
-        "date": "2026-11-26",
-        "nav": 1.2518
-      },
       {
         "date": "2026-11-27",
         "nav": 1.2616
@@ -4697,13 +4550,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 1.254
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 1.2535
       }
     ],
     "762001": [
-      {
-        "date": "2026-11-26",
-        "nav": 1.0452
-      },
       {
         "date": "2026-11-27",
         "nav": 1.0507
@@ -4779,13 +4632,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 1.0738
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 1.069
       }
     ],
     "750005": [
-      {
-        "date": "2026-11-26",
-        "nav": 1.1628
-      },
       {
         "date": "2026-11-27",
         "nav": 1.1744
@@ -4861,13 +4714,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 1.1666
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 1.1642
       }
     ],
     "750001": [
-      {
-        "date": "2026-11-26",
-        "nav": 2.6362
-      },
       {
         "date": "2026-11-27",
         "nav": 2.7684
@@ -4943,13 +4796,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 2.6331
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 2.6323
       }
     ],
     "740001": [
-      {
-        "date": "2026-11-26",
-        "nav": 2.004
-      },
       {
         "date": "2026-11-27",
         "nav": 2.235
@@ -5025,13 +4878,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 2.053
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 2.071
       }
     ],
     "730002": [
-      {
-        "date": "2026-11-26",
-        "nav": 1.5923
-      },
       {
         "date": "2026-11-27",
         "nav": 1.5848
@@ -5107,13 +4960,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 1.6094
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 1.6064
       }
     ],
     "730001": [
-      {
-        "date": "2026-11-26",
-        "nav": 0.4492
-      },
       {
         "date": "2026-11-27",
         "nav": 0.4971
@@ -5189,13 +5042,13 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 0.4729
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 0.4854
       }
     ],
     "720001": [
-      {
-        "date": "2026-11-26",
-        "nav": 8.236
-      },
       {
         "date": "2026-11-27",
         "nav": 9.196
@@ -5271,6 +5124,10 @@ window.fundData = {
       {
         "date": "2026-12-23",
         "nav": 7.854
+      },
+      {
+        "date": "2026-12-24",
+        "nav": 7.88
       }
     ]
   },
@@ -5279,126 +5136,126 @@ window.fundData = {
       "code": "671030",
       "name": "西部利得事件驱动股票A",
       "type": "股票型",
-      "discount": 0.14,
-      "nav": 3.9676,
-      "price": 3.9676,
+      "discount": -0.05,
+      "nav": 4.1401,
+      "price": 4.1401,
       "signal": "正常"
     },
     {
       "code": "580008",
       "name": "东吴新产业精选股票A",
       "type": "股票型",
-      "discount": 0.4,
-      "nav": 2.5073,
-      "price": 2.5073,
+      "discount": 0.41,
+      "nav": 2.1146,
+      "price": 2.1146,
       "signal": "正常"
     },
     {
       "code": "540010",
       "name": "汇丰晋信科技先锋股票",
       "type": "股票型",
-      "discount": 0.71,
-      "nav": 3.0279,
-      "price": 3.0279,
+      "discount": 0.76,
+      "nav": 3.0397,
+      "price": 3.0397,
       "signal": "正常"
     },
     {
       "code": "540009",
       "name": "汇丰晋信消费红利股票",
       "type": "股票型",
-      "discount": -0.0,
-      "nav": 0.8052,
-      "price": 0.8052,
+      "discount": 0.0,
+      "nav": 0.7996,
+      "price": 0.7996,
       "signal": "正常"
     },
     {
       "code": "540008",
       "name": "汇丰晋信低碳先锋股票A",
       "type": "股票型",
-      "discount": 0.18,
-      "nav": 1.7739,
-      "price": 1.7739,
+      "discount": 0.11,
+      "nav": 1.7626,
+      "price": 1.7626,
       "signal": "正常"
     },
     {
       "code": "540007",
       "name": "汇丰晋信中小盘股票",
       "type": "股票型",
-      "discount": 0.14,
-      "nav": 2.4278,
-      "price": 2.4278,
+      "discount": 0.12,
+      "nav": 2.4211,
+      "price": 2.4211,
       "signal": "正常"
     },
     {
       "code": "540006",
       "name": "汇丰晋信大盘股票A",
       "type": "股票型",
-      "discount": 0.02,
-      "nav": 5.2677,
-      "price": 5.2677,
+      "discount": -0.01,
+      "nav": 5.277,
+      "price": 5.277,
       "signal": "正常"
     },
     {
       "code": "519975",
       "name": "长信量化中小盘股票A",
       "type": "股票型",
-      "discount": 0.05,
-      "nav": 1.642,
-      "price": 1.642,
+      "discount": 0.01,
+      "nav": 1.663,
+      "price": 1.663,
       "signal": "正常"
     },
     {
       "code": "519965",
       "name": "长信量化多策略股票A",
       "type": "股票型",
-      "discount": 0.15,
-      "nav": 1.0816,
-      "price": 1.0816,
+      "discount": 0.14,
+      "nav": 1.0863,
+      "price": 1.0863,
       "signal": "正常"
     },
     {
       "code": "519935",
       "name": "长信创新驱动股票A",
       "type": "股票型",
-      "discount": 0.15,
-      "nav": 2.421,
-      "price": 2.421,
+      "discount": 0.12,
+      "nav": 2.451,
+      "price": 2.451,
       "signal": "正常"
     },
     {
       "code": "519714",
       "name": "交银消费新驱动股票A",
       "type": "股票型",
-      "discount": -0.06,
-      "nav": 1.232,
-      "price": 1.232,
+      "discount": -0.05,
+      "nav": 1.223,
+      "price": 1.223,
       "signal": "正常"
     },
     {
       "code": "519673",
       "name": "银河康乐股票A",
       "type": "股票型",
-      "discount": -0.06,
-      "nav": 2.13,
-      "price": 2.13,
+      "discount": -0.05,
+      "nav": 2.152,
+      "price": 2.152,
       "signal": "正常"
     },
     {
       "code": "519606",
       "name": "国泰金鑫股票A",
       "type": "股票型",
-      "discount": 0.53,
-      "nav": 1.2187,
-      "price": 1.2187,
+      "discount": 0.43,
+      "nav": 1.2246,
+      "price": 1.2246,
       "signal": "正常"
     },
     {
       "code": "519193",
       "name": "万家消费成长A",
       "type": "股票型",
-      "discount": -0.0,
-      "nav": 1.9322,
-      "price": 1.9322,
+      "discount": -0.01,
+      "nav": 1.9213,
+      "price": 1.9213,
       "signal": "正常"
     },
     {
@@ -5406,17 +5263,17 @@ window.fundData = {
       "name": "华夏智胜先锋股票(LOF)A",
       "type": "股票型",
       "discount": 0.13,
-      "nav": 1.3813,
-      "price": 1.3813,
+      "nav": 1.3853,
+      "price": 1.3853,
       "signal": "正常"
     },
     {
       "code": "501201",
       "name": "红土创新科技创新股票(LOF)A",
       "type": "股票型",
-      "discount": 0.48,
-      "nav": 1.2978,
-      "price": 1.2978,
+      "discount": 0.43,
+      "nav": 1.3199,
+      "price": 1.3199,
       "signal": "正常"
     },
     {
@@ -5424,17 +5281,17 @@ window.fundData = {
       "name": "国富中小盘股票A",
       "type": "股票型",
       "discount": -0.02,
-      "nav": 2.6577,
-      "price": 2.6577,
+      "nav": 2.6545,
+      "price": 2.6545,
       "signal": "正常"
     },
     {
       "code": "399011",
       "name": "中海医疗保健主题股票A",
       "type": "股票型",
-      "discount": 0.04,
-      "nav": 0.894,
-      "price": 0.894,
+      "discount": -0.02,
+      "nav": 0.9,
+      "price": 0.9,
       "signal": "正常"
     },
     {
@@ -5442,17 +5299,17 @@ window.fundData = {
       "name": "摩根大盘蓝筹股票A",
       "type": "股票型",
       "discount": -0.05,
-      "nav": 2.528,
-      "price": 2.528,
+      "nav": 2.5136,
+      "price": 2.5136,
       "signal": "正常"
     },
     {
       "code": "360001",
       "name": "光大量化股票A",
       "type": "股票型",
-      "discount": 0.12,
-      "nav": 1.1614,
-      "price": 1.1614,
+      "discount": 0.1,
+      "nav": 1.167,
+      "price": 1.167,
       "signal": "正常"
     }
   ],
@@ -5461,151 +5318,151 @@ window.fundData = {
       "code": "671030",
       "name": "西部利得事件驱动股票A",
       "type": "股票型",
-      "maxDrawdown": 4.11,
-      "sharpe": -2.67,
-      "calmar": -2.67
+      "maxDrawdown": 1.59,
+      "sharpe": -2.95,
+      "calmar": -2.95
     },
     {
       "code": "580008",
       "name": "东吴新产业精选股票A",
       "type": "股票型",
-      "maxDrawdown": 11.91,
-      "sharpe": -3.85,
-      "calmar": -3.85
+      "maxDrawdown": 12.43,
+      "sharpe": -3.82,
+      "calmar": -3.82
     },
     {
       "code": "540010",
       "name": "汇丰晋信科技先锋股票",
       "type": "股票型",
-      "maxDrawdown": 21.29,
-      "sharpe": -2.91,
-      "calmar": -2.91
+      "maxDrawdown": 22.71,
+      "sharpe": -2.82,
+      "calmar": -2.82
     },
     {
       "code": "540009",
       "name": "汇丰晋信消费红利股票",
       "type": "股票型",
-      "maxDrawdown": 0.03,
-      "sharpe": 4.84,
-      "calmar": 4.84
+      "maxDrawdown": 0.08,
+      "sharpe": 4.87,
+      "calmar": 4.87
     },
     {
       "code": "540008",
       "name": "汇丰晋信低碳先锋股票A",
       "type": "股票型",
-      "maxDrawdown": 5.43,
-      "sharpe": -2.88,
-      "calmar": -2.88
+      "maxDrawdown": 3.44,
+      "sharpe": -3.41,
+      "calmar": -3.41
     },
     {
       "code": "540007",
       "name": "汇丰晋信中小盘股票",
       "type": "股票型",
-      "maxDrawdown": 4.09,
-      "sharpe": -1.83,
-      "calmar": -1.83
+      "maxDrawdown": 3.58,
+      "sharpe": -1.92,
+      "calmar": -1.92
     },
     {
       "code": "540006",
       "name": "汇丰晋信大盘股票A",
       "type": "股票型",
-      "maxDrawdown": 0.69,
-      "sharpe": 0.39,
-      "calmar": 0.39
+      "maxDrawdown": 0.22,
+      "sharpe": 0.64,
+      "calmar": 0.64
     },
     {
       "code": "519975",
       "name": "长信量化中小盘股票A",
       "type": "股票型",
-      "maxDrawdown": 1.62,
-      "sharpe": -4.09,
-      "calmar": -4.09
+      "maxDrawdown": 0.27,
+      "sharpe": -4.84,
+      "calmar": -4.84
     },
     {
       "code": "519965",
       "name": "长信量化多策略股票A",
       "type": "股票型",
-      "maxDrawdown": 4.56,
-      "sharpe": -3.31,
-      "calmar": -3.31
+      "maxDrawdown": 4.28,
+      "sharpe": -3.51,
+      "calmar": -3.51
     },
     {
       "code": "519935",
       "name": "长信创新驱动股票A",
       "type": "股票型",
-      "maxDrawdown": 4.5,
-      "sharpe": -4.94,
-      "calmar": -4.94
+      "maxDrawdown": 3.53,
+      "sharpe": -5.53,
+      "calmar": -5.53
     },
     {
       "code": "519714",
       "name": "交银消费新驱动股票A",
       "type": "股票型",
-      "maxDrawdown": 1.72,
-      "sharpe": 3.59,
-      "calmar": 3.59
+      "maxDrawdown": 1.6,
+      "sharpe": 3.61,
+      "calmar": 3.61
     },
     {
       "code": "519673",
       "name": "银河康乐股票A",
       "type": "股票型",
-      "maxDrawdown": 1.71,
-      "sharpe": -1.14,
-      "calmar": -1.14
+      "maxDrawdown": 1.54,
+      "sharpe": -0.82,
+      "calmar": -0.82
     },
     {
       "code": "519606",
       "name": "国泰金鑫股票A",
       "type": "股票型",
-      "maxDrawdown": 15.81,
-      "sharpe": -3.3,
-      "calmar": -3.3
+      "maxDrawdown": 12.87,
+      "sharpe": -3.88,
+      "calmar": -3.88
     },
     {
       "code": "519193",
       "name": "万家消费成长A",
       "type": "股票型",
-      "maxDrawdown": 0.08,
-      "sharpe": 1.18,
-      "calmar": 1.18
+      "maxDrawdown": 0.24,
+      "sharpe": 0.97,
+      "calmar": 0.97
     },
     {
       "code": "501219",
       "name": "华夏智胜先锋股票(LOF)A",
       "type": "股票型",
-      "maxDrawdown": 3.88,
-      "sharpe": -3.19,
-      "calmar": -3.19
+      "maxDrawdown": 3.93,
+      "sharpe": -3.22,
+      "calmar": -3.22
     },
     {
       "code": "501201",
       "name": "红土创新科技创新股票(LOF)A",
       "type": "股票型",
-      "maxDrawdown": 14.43,
-      "sharpe": -4.19,
-      "calmar": -4.19
+      "maxDrawdown": 12.84,
+      "sharpe": -4.57,
+      "calmar": -4.57
     },
     {
       "code": "450009",
       "name": "国富中小盘股票A",
       "type": "股票型",
-      "maxDrawdown": 0.7,
-      "sharpe": 1.49,
-      "calmar": 1.49
+      "maxDrawdown": 0.73,
+      "sharpe": 1.81,
+      "calmar": 1.81
     },
     {
       "code": "399011",
       "name": "中海医疗保健主题股票A",
       "type": "股票型",
-      "maxDrawdown": 1.33,
-      "sharpe": 0.02,
-      "calmar": 0.02
+      "maxDrawdown": 0.68,
+      "sharpe": -0.5,
+      "calmar": -0.5
     },
     {
       "code": "376510",
       "name": "摩根大盘蓝筹股票A",
       "type": "股票型",
-      "maxDrawdown": 1.5,
+      "maxDrawdown": 1.54,
       "sharpe": 2.42,
       "calmar": 2.42
     },
@@ -5613,87 +5470,87 @@ window.fundData = {
       "code": "360001",
       "name": "光大量化股票A",
       "type": "股票型",
-      "maxDrawdown": 3.5,
-      "sharpe": -1.5,
-      "calmar": -1.5
+      "maxDrawdown": 2.88,
+      "sharpe": -1.57,
+      "calmar": -1.57
     }
   ],
   "news": [
     {
-      "title": "近日，记者走进坐落于北京的一处词元算力枢纽监控室，其运转情况被转化为实时二维图景，在巨型屏幕展示，几名现场工作人员正持续监测各项运行指标。同时，机房中响起机柜高速运转的轰鸣声，直观映照出市场旺盛的词元需求。当前，国内词元经济正进入落地建设期，各地多点布局、错位竞争。",
+      "title": "为全面落实民营经济促进法，进一步优化民营经济发展环境，激发民间投资活力，12月24日，国家发改委等七部门发布《关于深入贯彻民营经济促进法实施“法治护航民营经济”行动若干重点举措的通知》（以下简称《通知》）。",
       "tag": "快讯",
       "source": "东方财富",
-      "time": "00:29",
+      "time": "00:16",
       "impact": "neutral"
     },
     {
-      "title": "12月23日，国家医保局办公室公开发布关于印发《创新药等新上市药品首发价格挂网操作指引（试行）》（以下简称《操作指引》）的通知。这一文件与国家医保局此前发布的《关于建立创新药等新上市药品首发价格形成机制分类优化平台挂网服务的通知》配套，共分“分类办理”“申报资料”“首发价格稳定期”“受理和挂网”四章，自2027年1月1日起试行。",
+      "title": "深圳商报·读创客户端记者肖晗刘琼文/图2026年7月，国务院批复《扩大消费“十五五”规划》，这是新中国成立以来第一份国家级消费领域五年专项规划。规划明确提出，到2030年社会消费品零售总额达到60万亿元左右。而2025年我国社零总额刚突破50万亿元大关。增长的底气在哪里？答案或许藏在消费者心态的微妙变化中。过去几年，“性价比”是消费决策的关键词。",
       "tag": "快讯",
       "source": "东方财富",
-      "time": "00:25",
+      "time": "00:06",
       "impact": "neutral"
     },
     {
-      "title": "信息时报讯（记者李丹）昨日上午，广州市人民政府新闻办公室召开《广州市人工智能发展促进条例》（以下简称《条例》）新闻发布会。据悉，《条例》是广州市人大常委会2026年正式立法项目，也是系列产业立法中最重要的项目，将于明年元旦起施行。22条聚焦四个关键环节发布会介绍，《条例》于10月23日经市人大常委会审议通过，11月27日经省人大常委会批准，将于2027年1月1日起施行。",
+      "title": "长江日报消息，近日，武汉市政府召开专题会议研究推进脑机接口产业发展。会议指出，脑机接口是科技竞争和产业发展的重要新赛道，是国家和省市重点布局的未来产业之一。要立足武汉科教、医疗、产业等比较优势，找准突破方向和重点赛道，推动科技攻关和产业发展协同发力，加快打造全国脑机接口科技和产业创新高地。会议还强调，聚焦临床转化这个独特优势，强化概念验证、检验检测、临床试验等专业服务供给。",
       "tag": "快讯",
       "source": "东方财富",
-      "time": "00:21",
+      "time": "00:02",
       "impact": "neutral"
     },
     {
-      "title": "为提振民间投资、促进民营经济发展壮大，国家发改委等八部门联合印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》（下称《方案》），围绕明确参与重点、健全参与机制、保障合法权益、加强规范监管等方面提出针对性举措，支持民营企业融入和服务国家重大战略。",
+      "title": "据“北京发布”12月24日晚消息，2026年12月26日（周六）首班车起，轨道交通22号线（红庙—平谷）及14号线红庙站将开通试运营。作为京冀首条跨省域城市轨道交通线路，22号线开通后，河北燕郊至北京城市副中心约11分钟，至北京朝阳CBD核心区红庙站约37分钟，北三县、平谷区正式迈入首都“1小时交通圈”。",
       "tag": "快讯",
       "source": "东方财富",
-      "time": "00:17",
+      "time": "23:57",
       "impact": "neutral"
     },
     {
-      "title": "12月20日，新版《上海市出租汽车条例》正式施行，首次将巡游出租车、网约车、聚合平台纳入同一法规框架，开启“一法统管”的行业监管新阶段。新规刚刚施行，不少乘客反映高峰时段或偏远路段打车难、打车贵。另外一部分直接受影响的群体则是那些未落实双证合规的司机。",
+      "title": "当传统制造业迎面遇上人工智能，谁该给谁“让路”？答案不妨到广州的中大布匹市场找找。这个从20世纪80年代末由地摊商户自发聚集形成的专业市场，如今已经是全国最大的纺织面辅料交易基地之一。在大家印象里，“岭南衣”是和“珠江水、广东粮、粤家电”并称广东制造业“四件套”，代表的是广东最有代表性的传统产业品牌。",
       "tag": "快讯",
       "source": "东方财富",
-      "time": "23:15",
+      "time": "23:30",
       "impact": "neutral"
     },
     {
-      "title": "人工智能（AI）取代打工人后谁来交税？欧盟之后，英国也开始思考向AI征税的可能性。其中，最受关注的一项提议，就是对AI大模型消耗的词元（Token）征税，企业使用的AI算力越多，可能需要缴纳的税款也就越多。但有经济学家警告称，若AI推动收入从劳动者向拥有并运营相关技术的科技企业转移，国民经济中占比更高的收入将转而适用针对企业利润设置的更低税率，进而导致税基结构失衡。",
+      "title": "12月24日，全国人大常委会法制工作委员会举行记者会，发言人施春风介绍立法工作有关情况并回答记者提问。据悉，十四届全国人大常委会第七十七次委员长会议决定，十四届全国人大常委会第二十六次会议于12月28日至31日在北京举行。委员长会议建议，十四届全国人大常委会第二十六次会议审议国有资产法草案、金融法草案等。施春风介绍，关于金融法草案三次审议稿。",
       "tag": "快讯",
       "source": "东方财富",
-      "time": "22:47",
+      "time": "23:26",
       "impact": "neutral"
     },
     {
-      "title": "12月29日，单抗类生物药首次全国联盟集采将在合肥开标。单抗类生物药是治疗恶性肿瘤等重大疾病的常用药品，群众对开展集采呼声较高。记者向医保部门有关专家了解了此次集采规则。问：启动全国集采的原因？答：生物医药领域是当前国内医药产业的重点方向，这几年来规模持续增长。近年来，国产单抗生物类似药陆续上市普及，群众对开展生物药集采呼声比较高。",
+      "title": "12月24日，据新华社消息，全国住房城乡建设工作会议12月23日至24日在北京召开。另据住房和城乡建设部官网消息，此次会议总结回顾2026年工作，分析面临的形势和任务，研究部署2027年重点工作，重点抓好四方面工作——城市工作、住房和房地产、建筑业发展、基础支撑。",
       "tag": "快讯",
       "source": "东方财富",
-      "time": "22:44",
+      "time": "23:24",
       "impact": "neutral"
     },
     {
-      "title": "多家沪市大消费公司回顾2026年经营成果、展望2027年计划中国基金报记者郑俊婷近期召开的中央经济工作会议提出，要整体优化扩大内需政策，推动消费扩容提质，加快培育银发经济、体验消费、文旅康养、家政服务等消费增长点，为大消费行业转型升级标定了航向。",
+      "title": "1、迈向2035！舟山最新规划来了今天上午，舟山市召开《舟山市海岸带及海洋空间规划（2021-2035年）》成果发布会，介绍《舟山市海岸带及海洋空间规划（2021-2035年）》的相关情况并回答大家关心、关注的一些问题。《舟山市海岸带及海洋空间规划（2021-2035年）》（以下简称《规划》）中提出，构建“两带协同、三生融汇、岛群联动”总体格局。",
       "tag": "快讯",
       "source": "东方财富",
-      "time": "22:43",
+      "time": "23:14",
       "impact": "neutral"
     },
     {
-      "title": "12月23日，商务部消费促进司相关负责人对2026年前11个月国内消费运行态势作出官方解读，国内消费市场在复杂的外部环境和产业转型压力下，整体保持稳步扩容的基本盘。根据官方披露数据，前11个月全国社会消费商品和服务零售总额同比提升2.5%，消费市场的韧性特征进一步凸显。线上渠道对线下消费的托底作用在今年表现得尤为突出。",
+      "title": "全国首个“Token自由岛”（Token指“词元”——编者注）落地浙江黄龙岛。12月22日，浙江舟山嵊泗县宣布，将在黄龙岛打造“Token自由岛”，面向数字游民和旅居游客提供免费AI服务。12月23日，上海发布OPC（一人公司）专项政策，将发放等价每月最高5000元词元补贴。据了解，上海研究制定相关政策，旨在将自身资源禀赋转化为OPC集聚发展的生态优势。",
       "tag": "快讯",
       "source": "东方财富",
-      "time": "22:39",
+      "time": "23:09",
       "impact": "neutral"
     },
     {
-      "title": "新修订的《上海市出租汽车条例》（以下简称《条例》）于10月20日正式施行，标志着上海出租汽车行业迈入巡游出租车与网约车一体化、法治化、规范化管理的全新发展阶段。",
+      "title": "即将施行的2027版医保目录中，新增了CAR-T药品，需要明确结算时间。国家医保局在12月24日由国新办举行的吹风会上回应，相应药品回输发生在2027年1月1日目录正式执行后，并且按照谈判确定的支付标准进行结算的，医保基金可以支付药品费用。国家医保局医药服务管理司司长黄心宇介绍，今年医保目录调整中，通过谈判新增了一款细胞治疗类药品，就是CAR-T药品瑞基奥仑赛注射液。",
       "tag": "快讯",
       "source": "东方财富",
-      "time": "22:38",
+      "time": "23:05",
       "impact": "neutral"
     }
   ],
   "sentimentIndex": {
-    "score": 45,
+    "score": 51,
     "label": "中性",
-    "upDownRatio": "1,673/2,163",
+    "upDownRatio": "3,388/1,306",
     "boardUpRatio": "0/0"
   },
   "capitalDecoder": [],
